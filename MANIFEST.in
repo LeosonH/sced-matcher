@@ -1,0 +1,8 @@
+include README.md
+include LICENSE.txt
+include CHANGELOG.md
+recursive-include sced_matcher/data *.csv
+include sced_matcher/py.typed
+recursive-include tests *.py
+include scripts/build_catalog.py
+include examples/*.csv

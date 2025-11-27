@@ -1,0 +1,498 @@
+code,title,description,change_status
+02061,Integrated Math—multi-year equivalent,"The Integrated Math course description has been updated and should now be coded using 02062, 02063, 02064, or 02065.",SCED 3.0 Archived Course
+02131,IB Mathematical Studies,IB Mathematical Studies courses are no longer offered and this code is now archived. See course description for IB Mathematics: Applications and Interpretation (02139) or IB Mathematics: Analysis and Approaches (02140) to code existing courses.,SCED 8.0 Archived Course
+02132,IB Mathematics,IB Mathematical Studies courses are no longer offered and this code is now archived. See course description for IB Mathematics: Applications and Interpretation (02139) or IB Mathematics: Analysis and Approaches (02140) to code existing courses.,SCED 8.0 Archived Course
+02133,IB Mathematics and Computing—SL,IB Mathematics and Computing—SL courses are no longer offered and this code is now archived. See course description for IB Computer Science (10159) to code existing courses.,SCED 2.0 Archived Course
+02134,IB Further Mathematics,IB Mathematical Studies courses are no longer offered and this code is now archived. See course description for IB Mathematics: Applications and Interpretation (02139) or IB Mathematics: Analysis and Approaches (02140) to code existing courses.,SCED 8.0 Archived Course
+03155,AP Physics B,AP Physics B courses are no longer offered and this code is now archived.  See course descriptions for AP Physics 1 (03165) and AP Physics 2 (03166) to code existing courses.,SCED 4.0 Archived Course
+03158,Life Science,This code is now archived; use code 03071.,SCED 11.0 Archived Course
+03160,IB Physical Science,IB Physical Science  courses are no longer offered and this code is now archived. See course description for IB Chemistry (03107) or IB Physics (03157) to code existing courses.,SCED 2.0 Archived Course
+04057,AP World History,AP World History courses are no longer offered and this code is now archived.  See course description for AP World History: Modern (04067) to code existing courses.,SCED 6.0 Archived Course
+04066,IB Islamic History,This code is now archived. Select a code from the remaining World History series of courses.,SCED 4.0 Archived Course
+04168,IB Twentieth Century World History,"This code is now archived. Select a code from the remaining Government, Politics and Law series of courses.",SCED 4.0 Archived Course
+04262,IB Organization Studies,IB Organization Studies courses are no longer offered and this code is now archived. Please see course description for IB Business Management (12059) to code existing courses.,SCED 2.0 Archived Course
+05054,Exploration in Drama,Exploration in Drama courses are now archived. See the course descriptions for Introduction to Theater (05051) or Theater Arts (05052) to code existing courses.,SCED 1.0 Archived Course
+05171,AP Studio Art—General Portfolio,AP Studio Art—General Portfolio courses are no longer offered and this code is now archived. See course descriptions for AP Studio Art—Two-Dimensional (05174) and AP Studio Art—Three-Dimensional (05175) to code existing courses.,SCED 1.0 Archived Course
+06028,Foreign Language (early childhood education),Foreign Language (early childhood education) courses are now archived. Course codes and descriptions that are language-specific have been developed; use grade span element to convey at which grade level the course is offered.,SCED 3.0 Archived Course
+06029,Foreign Language (pre-kindergarten),Foreign Language (pre-kindergarten) courses are now archived. Course codes and descriptions that are language-specific have been developed; use grade span element to convey at which grade level the course is offered.,SCED 3.0 Archived Course
+06030,Foreign Language (kindergarten),Foreign Language (kindergarten) courses are now archived. Course codes and descriptions that are language-specific have been developed; use grade span element to convey at which grade level the course is offered.,SCED 3.0 Archived Course
+06031,Foreign Language (grade 1),Foreign Language (grade 1) courses are now archived. Course codes and descriptions that are language-specific have been developed; use grade span element to convey at which grade level the course is offered.,SCED 3.0 Archived Course
+06032,Foreign Language (grade 2),Foreign Language (grade 2) courses are now archived. Course codes and descriptions that are language-specific have been developed; use grade span element to convey at which grade level the course is offered.,SCED 3.0 Archived Course
+06033,Foreign Language (grade 3),Foreign Language (grade 3) courses are now archived. Course codes and descriptions that are language-specific have been developed; use grade span element to convey at which grade level the course is offered.,SCED 3.0 Archived Course
+06034,Foreign Language (grade 4),Foreign Language (grade 4) courses are now archived. Course codes and descriptions that are language-specific have been developed; use grade span element to convey at which grade level the course is offered.,SCED 3.0 Archived Course
+06035,Foreign Language (grade 5),Foreign Language (grade 5) courses are now archived. Course codes and descriptions that are language-specific have been developed; use grade span element to convey at which grade level the course is offered.,SCED 3.0 Archived Course
+06036,Foreign Language (grade 6),Foreign Language (grade 6) courses are now archived. Course codes and descriptions that are language-specific have been developed; use grade span element to convey at which grade level the course is offered.,SCED 3.0 Archived Course
+06037,Foreign Language (grade 7),Foreign Language (grade 7) courses are now archived. Course codes and descriptions that are language-specific have been developed; use grade span element to convey at which grade level the course is offered.,SCED 3.0 Archived Course
+06038,Foreign Language (grade 8),Foreign Language (grade 8) courses are now archived. Course codes and descriptions that are language-specific have been developed; use grade span element to convey at which grade level the course is offered.,SCED 3.0 Archived Course
+06039,Foreign Language—General,This code is now archived; use code 24039.,SCED 3.0 Archived Course
+06100,Spanish (prior-to-secondary),The Spanish (prior-to-secondary) course description has been updated and should now be coded using 24050 or 24051.,SCED 3.0 Archived Course
+06101,Spanish I,The Spanish I course description has been updated; this code is now archived. Use code 24052.,SCED 3.0 Archived Course
+06102,Spanish II,The Spanish II course description has been updated; this code is now archived. Use code 24053.,SCED 3.0 Archived Course
+06103,Spanish III,The Spanish III course description has been updated; this code is now archived. Use code 24054.,SCED 3.0 Archived Course
+06104,Spanish IV,The Spanish IV course description has been updated; this code is now archived. Use code 24055.,SCED 3.0 Archived Course
+06105,Spanish V,The Spanish V course description has been updated; this code is now archived. Use code 24056.,SCED 3.0 Archived Course
+06106,Spanish for Native Speakers,The Spanish for Native Speakers course description has been updated; this code is now archived. Use code 24057.,SCED 3.0 Archived Course
+06107,Spanish Field Experience,The Spanish Field Experience course description has been updated; this code is now archived. Use code 24058.,SCED 3.0 Archived Course
+06108,Spanish Conversation and Culture,The Spanish Conversation and Culture course description has been updated; this code is now archived. Use code 24059.,SCED 3.0 Archived Course
+06109,Spanish Literature,The Spanish Literature course description has been updated; this code is now archived. Use code 24060.,SCED 3.0 Archived Course
+06110,IB Language A: Literature—Spanish,This code is now archived; use code 24062.,SCED 3.0 Archived Course
+06111,IB Language B—Spanish,This code is now archived; use code 24063.,SCED 3.0 Archived Course
+06112,AP Spanish Language and Culture,This code is now archived; use code 24064.,SCED 3.0 Archived Course
+06113,AP Spanish Literature and Culture,This code is now archived; use code 24065.,SCED 3.0 Archived Course
+06114,"IB Language B (Spanish), Middle Years Program",This code is now archived; use code 24066.,SCED 3.0 Archived Course
+06115,IB Language A: Language and Literature—Spanish,This code is now archived; use code 24067.,SCED 3.0 Archived Course
+06116,IB Language Ab Initio—Spanish,This code is now archived; use code 24068.,SCED 3.0 Archived Course
+06120,French (prior-to-secondary),The French (prior-to-secondary) course description has been updated and should now be coded using 24100 or 24101.,SCED 3.0 Archived Course
+06121,French I,The French I course description has been updated; this code is now archived. Use code 24102.,SCED 3.0 Archived Course
+06122,French II,The French II course description has been updated; this code is now archived. Use code 24103.,SCED 3.0 Archived Course
+06123,French III,The French III course description has been updated; this code is now archived. Use code 24104.,SCED 3.0 Archived Course
+06124,French IV,The French IV course description has been updated; this code is now archived. Use code 24105.,SCED 3.0 Archived Course
+06125,French V,The French V course description has been updated; this code is now archived. Use code 24106.,SCED 3.0 Archived Course
+06126,French for Native Speakers,The French for Native Speakers course description has been updated; this code is now archived. Use code 24107.,SCED 3.0 Archived Course
+06127,French Field Experience,The French Field Experience course description has been updated; this code is now archived. Use code 24108.,SCED 3.0 Archived Course
+06128,French Conversation and Culture,The French Conversation and Culture course description has been updated; this code is now archived. Use code 24109.,SCED 3.0 Archived Course
+06129,French Literature,The French Literature course description has been updated; this code is now archived. Use code 24110.,SCED 3.0 Archived Course
+06130,IB Language A: Literature—French,This code is now archived; use code 24112.,SCED 3.0 Archived Course
+06131,IB Language B—French,This code is now archived; use code 24113.,SCED 3.0 Archived Course
+06132,AP French Language  and Culture,This code is now archived; use code 24114.,SCED 3.0 Archived Course
+06133,AP French Literature,AP French Literature courses are no longer offered and this code is now archived.  See course descriptions for French Literature (06129) and AP French Language and Culture (06132) to code existing courses.,SCED 1.0 Archived Course
+06134,"IB Language B (French), Middle Years Program",This code is now archived; use code 24116.,SCED 3.0 Archived Course
+06135,IB Language A: Language and Literature—French,This code is now archived; use code 24117.,SCED 3.0 Archived Course
+06136,IB Language Ab Initio—French,This code is now archived; use code 24118.,SCED 3.0 Archived Course
+06140,Italian (prior-to-secondary),The Italian (prior-to-secondary) course description has been updated and should now be coded using 24150 or 24151.,SCED 3.0 Archived Course
+06141,Italian I,The Italian I course description has been updated; this code is now archived. Use code 24152.,SCED 3.0 Archived Course
+06142,Italian II,The Italian II course description has been updated; this code is now archived. Use code 24153.,SCED 3.0 Archived Course
+06143,Italian III,The Italian III course description has been updated; this code is now archived. Use code 24154.,SCED 3.0 Archived Course
+06144,Italian IV,The Italian IV course description has been updated; this code is now archived. Use code 24155.,SCED 3.0 Archived Course
+06145,Italian V,The Italian V course description has been updated; this code is now archived. Use code 24156.,SCED 3.0 Archived Course
+06146,Italian for Native Speakers,The Italian for Native Speakers course description has been updated; this code is now archived. Use code 24157.,SCED 3.0 Archived Course
+06147,Italian Field Experience,The Italian Field Experience course description has been updated; this code is now archived. Use code 24158.,SCED 3.0 Archived Course
+06148,Italian Conversation and Culture,The Italian Conversation and Culture course description has been updated; this code is now archived. Use code 24159.,SCED 3.0 Archived Course
+06149,Italian Literature,The Italian Literature course description has been updated; this code is now archived. Use code 24160.,SCED 3.0 Archived Course
+06150,IB Language A: Literature—Italian,This code is now archived; use code 24162.,SCED 3.0 Archived Course
+06151,IB Language B—Italian,This code is now archived; use code 24163.,SCED 3.0 Archived Course
+06152,AP Italian Language and Culture,This code is now archived; use code 24164.,SCED 3.0 Archived Course
+06153,"IB Language B (Italian), Middle Years Program",This code is now archived; use code 24166.,SCED 3.0 Archived Course
+06154,IB Language A: Language and Literature—Italian,This code is now archived; use code 24167.,SCED 3.0 Archived Course
+06155,IB Language Ab Initio—Italian,This code is now archived; use code 24168.,SCED 3.0 Archived Course
+06160,Portuguese (prior-to-secondary),The Portuguese (prior-to-secondary) course description has been updated and should now be coded using 24200 or 24201.,SCED 3.0 Archived Course
+06161,Portuguese I,The Portuguese I course description has been updated; this code is now archived. Use code 24202.,SCED 3.0 Archived Course
+06162,Portuguese II,The Portuguese II course description has been updated; this code is now archived. Use code 24203.,SCED 3.0 Archived Course
+06163,Portuguese III,The Portuguese III course description has been updated; this code is now archived. Use code 24204.,SCED 3.0 Archived Course
+06164,Portuguese IV,The Portuguese IV course description has been updated; this code is now archived. Use code 24205.,SCED 3.0 Archived Course
+06165,Portuguese V,The Portuguese V course description has been updated; this code is now archived. Use code 24206.,SCED 3.0 Archived Course
+06166,Portuguese for Native Speakers,The Portuguese for Native Speakers course description has been updated; this code is now archived. Use code 24207.,SCED 3.0 Archived Course
+06167,Portuguese Field Experience,The Portuguese Field Experience course description has been updated; this code is now archived. Use code 24208.,SCED 3.0 Archived Course
+06168,Portuguese Conversation and Culture,The Portuguese Conversation and Culture course description has been updated; this code is now archived. Use code 24209.,SCED 3.0 Archived Course
+06169,Portuguese Literature,The Portuguese Literature course description has been updated; this code is now archived. Use code 24210.,SCED 3.0 Archived Course
+06170,IB Language A: Literature—Portugese,This code is now archived; use code 24212.,SCED 3.0 Archived Course
+06171,IB Language B—Portuguese,This code is now archived; use code 24213.,SCED 3.0 Archived Course
+06172,"IB Language B (Portuguese), Middle Years Program",This code is now archived; use code 24216.,SCED 3.0 Archived Course
+06173,IB Language A: Language and Literature—Portugese,This code is now archived; use code 24217.,SCED 3.0 Archived Course
+06174,IB Language Ab Initio—Portuguese,IB Language Ab Initio—Portuguese courses are no longer offered and have been archived.,SCED 3.0 Archived Course
+06181,Romance/Italic Language I,"Romance/Italic Language I courses are now archived. Use World Language I (Other Language) (24952) for Romance/Italic languages not otherwise described (e.g., Catalan, Sardinian, or Haitian Creole).",SCED 3.0 Archived Course
+06182,Romance/Italic Language II,"Romance/Italic Language II courses are now archived. Use World Language II (Other Language) (24953) for Romance/Italic languages not otherwise described (e.g., Catalan, Sardinian, or Haitian Creole).",SCED 3.0 Archived Course
+06183,Romance/Italic Language III,"Romance/Italic Language III courses are now archived. Use World Language III (Other Language) (24954) for Romance/Italic languages not otherwise described (e.g., Catalan, Sardinian, or Haitian Creole).",SCED 3.0 Archived Course
+06184,Romance/Italic Language IV,"Romance/Italic Language IV courses are now archived. Use World Language IV (Other Language) (24955) for Romance/Italic languages not otherwise described (e.g., Catalan, Sardinian, or Haitian Creole).",SCED 3.0 Archived Course
+06185,Romance/Italic Language V,"Romance/Italic Language V courses are now archived. Use World Language V (Other Language) (24956) for Romance/Italic languages not otherwise described (e.g., Catalan, Sardinian, or Haitian Creole).",SCED 3.0 Archived Course
+06186,Romance/Italic Language for Native Speakers,"Romance/Italic Language for Native Speakers are now archived. Use World Language for Native Speakers (Other Language) (24957) for Romance/Italic languages not otherwise described (e.g., Catalan, Sardinian, or Haitian Creole).",SCED 3.0 Archived Course
+06187,Romance/Italic Language Field Experience,"Romance/Italic Language Field Experience courses are now archived. Use World Language Field Experience (Other Language) (24958) for Romance/Italic languages not otherwise described (e.g., Catalan, Sardinian, or Haitian Creole).",SCED 3.0 Archived Course
+06188,Romance/Italic Language Conversation and Culture,"Romance/Italic Language Conversation and Culture courses are now archived. Use World Language Conversation and Culture (Other Language) (24959) for Romance/Italic languages not otherwise described (e.g., Catalan, Sardinian, or Haitian Creole).",SCED 3.0 Archived Course
+06189,Romance/Italic Literature,"Romance/Italic Literature courses are now archived. Use World Language Literature (Other Language) (24960) for Romance/Italic languages not otherwise described (e.g., Catalan, Sardinian, or Haitian Creole).",SCED 3.0 Archived Course
+06190,IB Language A: Literature—Romance/Italic Language,"IB Language A: Literature—Romance/Italic Language courses are now archived. Use the codes for IB Spanish, IB Portuguese, or IB Language—World Language (Other Language) course codes.",SCED 3.0 Archived Course
+06191,IB Language B—Romance/Italic Language,"IB Language B—Romance/Italic Language courses are now archived. Use the codes for IB Spanish, IB Portuguese, or IB Language—World Language (Other Language) course codes.",SCED 3.0 Archived Course
+06192,IB Language A: Language and Literature—Romance/Italic Language,"IB Language A: Language and Literature—Romance/Italic Language courses are now archived. Use the codes for IB Spanish, IB Portuguese, or IB Language—World Language (Other Language) course codes.",SCED 3.0 Archived Course
+06193,IB Language Ab Initio—Romance/Italic Language,"IB Language Ab Initio—Romance/Italic Language courses are now archived. Use the codes for IB Spanish, IB Portuguese, or IB Language—World Language (Other Language) course codes.",SCED 3.0 Archived Course
+06199,Romance/Italic Language—Other,Romance/Italic Language—Other courses are now archived. Use World Language (Other Language)—Other (24989).,SCED 3.0 Archived Course
+06200,German (prior-to-secondary),The German (prior-to-secondary) course description has been updated and should now be coded using 24250 or 24251.,SCED 3.0 Archived Course
+06201,German I,The German I course description has been updated; this code is now archived. Use code 24252.,SCED 3.0 Archived Course
+06202,German II,The German II course description has been updated; this code is now archived. Use code 24253.,SCED 3.0 Archived Course
+06203,German III,The German III course description has been updated; this code is now archived. Use code 24254.,SCED 3.0 Archived Course
+06204,German IV,The German IV course description has been updated; this code is now archived. Use code 24255.,SCED 3.0 Archived Course
+06205,German V,The German V course description has been updated; this code is now archived. Use code 24256.,SCED 3.0 Archived Course
+06206,German for Native Speakers,The German for Native Speakers course description has been updated; this code is now archived. Use code 24257.,SCED 3.0 Archived Course
+06207,German Field Experience,The German Field Experience course description has been updated; this code is now archived. Use code 24258.,SCED 3.0 Archived Course
+06208,German Conversation and Culture,The German Conversation and Culture course description has been updated; this code is now archived. Use code 24259.,SCED 3.0 Archived Course
+06209,German Literature,The German Literature course description has been updated; this code is now archived. Use code 24260.,SCED 3.0 Archived Course
+06210,IB Language A: Literature—German,This code is now archived; use code 24262.,SCED 3.0 Archived Course
+06211,IB Language B—German,This code is now archived; use code 24263.,SCED 3.0 Archived Course
+06212,AP German Language and Culture,This code is now archived; use code 24264.,SCED 3.0 Archived Course
+06213,"IB Language B (German), Middle Years Program",This code is now archived; use code 24266.,SCED 3.0 Archived Course
+06214,IB Language A: Language and Literature—German,This code is now archived; use code 24267.,SCED 3.0 Archived Course
+06215,IB Language Ab Initio—German,This code is now archived; use code 24268.,SCED 3.0 Archived Course
+06241,Germanic Language I,"Germanic Language I courses are now archived. Use World Language I (Other Language) (24952) for Germanic languages not otherwise described (e.g., Dutch or Flemish).",SCED 3.0 Archived Course
+06242,Germanic Language II,"Germanic Language II courses are now archived. Use World Language II (Other Language) (24953) for Germanic languages not otherwise described (e.g., Dutch or Flemish).",SCED 3.0 Archived Course
+06243,Germanic Language III,"Germanic Language III courses are now archived. Use World Language III (Other Language) (24954) for Germanic languages not otherwise described (e.g., Dutch or Flemish).",SCED 3.0 Archived Course
+06244,Germanic Language IV,"Germanic Language IV courses are now archived. Use World Language IV (Other Language) (24955) for Germanic languages not otherwise described (e.g., Dutch or Flemish).",SCED 3.0 Archived Course
+06245,Germanic Language V,"Germanic Language V courses are now archived. Use World Language V (Other Language) (24956) for Germanic languages not otherwise described (e.g., Dutch or Flemish).",SCED 3.0 Archived Course
+06246,Germanic Language for Native Speakers,"Germanic Language for Native Speakers are now archived. Use World Language for Native Speakers (Other Language) (24957) for Germanic languages not otherwise described (e.g., Dutch or Flemish).",SCED 3.0 Archived Course
+06247,Germanic Language Field Experience,"Germanic Language Field Experience courses are now archived. Use World Language Field Experience (Other Language) (24958) for Germanic languages not otherwise described (e.g., Dutch or Flemish).",SCED 3.0 Archived Course
+06248,Germanic Language Conversation and Culture,"Germanic Language Conversation and Culture courses are now archived. Use World Language Conversation and Culture (Other Language) (24959) for Germanic languages not otherwise described (e.g., Dutch or Flemish).",SCED 3.0 Archived Course
+06249,Germanic Literature,"Germanic Literature courses are now archived. Use World Language Literature (Other Language) (24960) for Germanic languages not otherwise described (e.g., Dutch or Flemish).",SCED 3.0 Archived Course
+06250,IB Language A: Literature—Germanic Language,IB Language A: Literature—Germanic Language courses are now archived. Use the codes for IB German or IB Language—World Language (Other Language) course codes.,SCED 3.0 Archived Course
+06251,IB Language B—Germanic Language,IB Language B—Germanic Language courses are now archived. Use the codes for IB German or IB Language—World Language (Other Language) course codes.,SCED 3.0 Archived Course
+06252,IB Language A: Language and Literature—Germanic Language,IB Language A: Language and Literature—Germanic Language courses are now archived. Use the codes for IB German or IB Language—World Language (Other Language) course codes.,SCED 3.0 Archived Course
+06253,IB Language Ab Initio—Germanic Language,IB Language Ab Initio—Germanic Language courses are now archived. Use the codes for IB German or IB Language—World Language (Other Language) course codes.,SCED 3.0 Archived Course
+06259,Germanic Language—Other,Germanic Language—Other courses are now archived. Use World Language (Other Language)—Other (24989).,SCED 3.0 Archived Course
+06261,Celtic Language I,"Celtic Language I courses are now archived. Use World Language I (Other Language) (24952) for Celtic languages (e.g., Gaelic or Welsh).",SCED 3.0 Archived Course
+06262,Celtic Language II,"Celtic Language II courses are now archived. Use World Language II (Other Language) (24953) for Celtic languages (e.g., Gaelic or Welsh).",SCED 3.0 Archived Course
+06263,Celtic Language III,"Celtic Language III courses are now archived. Use World Language III (Other Language) (24954) for Celtic languages (e.g., Gaelic or Welsh).",SCED 3.0 Archived Course
+06264,Celtic Language IV,"Celtic Language IV courses are now archived. Use World Language IV (Other Language) (24955) for Celtic languages (e.g., Gaelic or Welsh).",SCED 3.0 Archived Course
+06265,Celtic Language V,"Celtic Language V courses are now archived. Use World Language V (Other Language) (24956) for Celtic languages (e.g., Gaelic or Welsh).",SCED 3.0 Archived Course
+06266,Celtic Language for Native Speakers,"Celtic Language for Native Speakers are now archived. Use World Language for Native Speakers (Other Language) (24957) for Celtic languages (e.g., Gaelic or Welsh).",SCED 3.0 Archived Course
+06267,Celtic Language Field Experience,"Celtic Language Field Experience courses are now archived. Use World Language Field Experience (Other Language) (24958) for Celtic languages (e.g., Gaelic or Welsh).",SCED 3.0 Archived Course
+06268,Celtic Language Conversation and Culture,"Celtic Language Conversation and Culture courses are now archived. Use World Language Conversation and Culture (Other Language) (24959) for Celtic languages (e.g., Gaelic or Welsh).",SCED 3.0 Archived Course
+06269,Celtic Literature,"Celtic Literature courses are now archived. Use World Language Literature (Other Language) (24960) for Celtic languages (e.g., Gaelic or Welsh).",SCED 3.0 Archived Course
+06270,IB Language A: Literature—Celtic Language,IB Language A: Literature—Celtic Language courses are now archived. Use the IB Language—World Language (Other Language) course codes.,SCED 3.0 Archived Course
+06271,IB Language B—Celtic Language,IB Language B—Celtic Language courses are now archived. Use the IB Language—World Language (Other Language) course codes.,SCED 3.0 Archived Course
+06272,IB Language A: Language and Literature—Celtic Language,IB Language A: Language and Literature—Celtic Language courses are now archived. Use the IB Language—World Language (Other Language) course codes.,SCED 3.0 Archived Course
+06273,IB Language Ab Initio—Celtic Language,IB Language Ab Initio—Celtic Language courses are now archived. Use the IB Language—World Language (Other Language) course codes.,SCED 3.0 Archived Course
+06279,Celtic Language—Other,Celtic Language—Other courses are now archived. Use World Language (Other Language)—Other (24989).,SCED 3.0 Archived Course
+06280,Greek (prior-to-secondary),The Greek (prior-to-secondary) course description has been updated and should now be coded using 24300 or 24301.,SCED 3.0 Archived Course
+06281,Greek I,The Greek I course description has been updated; this code is now archived. Use code 24302.,SCED 3.0 Archived Course
+06282,Greek II,The Greek II course description has been updated; this code is now archived. Use code 24303.,SCED 3.0 Archived Course
+06283,Greek III,The Greek III course description has been updated; this code is now archived. Use code 24304.,SCED 3.0 Archived Course
+06284,Greek IV,The Greek IV course description has been updated; this code is now archived. Use code 24305.,SCED 3.0 Archived Course
+06285,Greek V,The Greek V course description has been updated; this code is now archived. Use code 24306.,SCED 3.0 Archived Course
+06286,Greek for Native Speakers,The Greek for Native Speakers course description has been updated; this code is now archived. Use code 24307.,SCED 3.0 Archived Course
+06287,Greek Field Experience,The Greek Field Experience course description has been updated; this code is now archived. Use code 24308.,SCED 3.0 Archived Course
+06288,Greek Conversation and Culture,The Greek Conversation and Culture course description has been updated; this code is now archived. Use code 24309.,SCED 3.0 Archived Course
+06289,Greek Literature,The Greek Literature course description has been updated; this code is now archived. Use code 24310.,SCED 3.0 Archived Course
+06290,IB Language A: Literature—Greek,This code is now archived; use code 24312.,SCED 3.0 Archived Course
+06291,IB Language B: Literature—Greek,IB Language B—Greek courses are no longer offered and have been archived.,SCED 3.0 Archived Course
+06292,IB Language A: Language and Literature—Greek,This code is now archived; use code 24317.,SCED 3.0 Archived Course
+06293,IB Language Ab Initio—Greek,IB Language Ab Initio—Greek courses are no longer offered and have been archived.,SCED 3.0 Archived Course
+06299,Greek—Other,This code is now archived; use code 24339.,SCED 3.0 Archived Course
+06300,Latin (prior-to-secondary),The Latin (prior-to-secondary) course description has been updated and should now be coded using 24340.,SCED 3.0 Archived Course
+06301,Latin I,The Latin I course description has been updated; this code is now archived. Use code 24342.,SCED 3.0 Archived Course
+06302,Latin II,The Latin II course description has been updated; this code is now archived. Use code 24343.,SCED 3.0 Archived Course
+06303,Latin III,The Latin III course description has been updated; this code is now archived. Use code 24344.,SCED 3.0 Archived Course
+06304,Latin IV,The Latin IV course description has been updated; this code is now archived. Use code 24345.,SCED 3.0 Archived Course
+06305,Latin V,The Latin V course description has been updated; this code is now archived. Use code 24346.,SCED 3.0 Archived Course
+06311,IB Classical Languages—Latin,This code is now archived; use code 24352.,SCED 3.0 Archived Course
+06313,"AP Latin (Virgil, Catullus and Horace)",This code is now archived; use code 24355.,SCED 3.0 Archived Course
+06320,Classical Greek (prior-to-secondary),The Classical Greek (prior-to-secondary) course description has been updated and should now be coded using 24370.,SCED 3.0 Archived Course
+06321,Classical Greek I,The Classical Greek I course description has been updated; this code is now archived. Use code 24372.,SCED 3.0 Archived Course
+06322,Classical Greek II,The Classical Greek II course description has been updated; this code is now archived. Use code 24373.,SCED 3.0 Archived Course
+06323,Classical Greek III,The Classical Greek III course description has been updated; this code is now archived. Use code 24374.,SCED 3.0 Archived Course
+06324,Classical Greek IV,The Classical Greek IV course description has been updated; this code is now archived. Use code 24375.,SCED 3.0 Archived Course
+06325,Classical Greek V,The Classical Greek V course description has been updated; this code is now archived. Use code 24376.,SCED 3.0 Archived Course
+06331,IB Classical Languages—Greek,This code is now archived; use code 24382.,SCED 3.0 Archived Course
+06332,"IB Language B (Greek), Middle Years Program",This code is now archived; use code 24316.,SCED 3.0 Archived Course
+06359,Classical Languages—Other,Classical Languages—Other courses are now archived. Use World Language (Other Language)—Other (24989).,SCED 3.0 Archived Course
+06400,Chinese (prior-to-secondary),The Chinese (prior-to-secondary) course description has been updated and should now be coded using 24400 or 24401.,SCED 3.0 Archived Course
+06401,Chinese I,The Chinese I course description has been updated; this code is now archived. Use code 24402.,SCED 3.0 Archived Course
+06402,Chinese II,The Chinese II course description has been updated; this code is now archived. Use code 24403.,SCED 3.0 Archived Course
+06403,Chinese III,The Chinese III course description has been updated; this code is now archived. Use code 24404.,SCED 3.0 Archived Course
+06404,Chinese IV,The Chinese IV course description has been updated; this code is now archived. Use code 24405.,SCED 3.0 Archived Course
+06405,Chinese V,The Chinese V course description has been updated; this code is now archived. Use code 24406.,SCED 3.0 Archived Course
+06406,Chinese for Native Speakers,The Chinese for Native Speakers course description has been updated; this code is now archived. Use code 24407.,SCED 3.0 Archived Course
+06407,Chinese Field Experience,The Chinese Field Experience course description has been updated; this code is now archived. Use code 24408.,SCED 3.0 Archived Course
+06408,Chinese Conversation and Culture,The Chinese Conversation and Culture course description has been updated; this code is now archived. Use code 24409.,SCED 3.0 Archived Course
+06409,Chinese Literature,The Chinese Literature course description has been updated; this code is now archived. Use code 24410.,SCED 3.0 Archived Course
+06410,IB Language A: Literature—Chinese,This code is now archived; use code 24412.,SCED 3.0 Archived Course
+06411,IB Language B—Chinese,This code is now archived; use code 24413.,SCED 3.0 Archived Course
+06412,AP Chinese Language and Culture,This code is now archived; use code 24414.,SCED 3.0 Archived Course
+06413,"IB Language B (Chinese), Middle Years Program",This code is now archived; use code 24416.,SCED 3.0 Archived Course
+06414,IB Language A: Language and Literature—Chinese,This code is now archived; use code 24417.,SCED 3.0 Archived Course
+06415,IB Language Ab Initio—Chinese,This code is now archived; use code 24418.,SCED 3.0 Archived Course
+06420,Japanese (prior-to-secondary),The Japanese (prior-to-secondary) course description has been updated and should now be coded using 24450 or 24451.,SCED 3.0 Archived Course
+06421,Japanese I,The Japanese I course description has been updated; this code is now archived. Use code 24452.,SCED 3.0 Archived Course
+06422,Japanese II,The Japanese II course description has been updated; this code is now archived. Use code 24453.,SCED 3.0 Archived Course
+06423,Japanese III,The Japanese III course description has been updated; this code is now archived. Use code 24454.,SCED 3.0 Archived Course
+06424,Japanese IV,The Japanese IV course description has been updated; this code is now archived. Use code 24455.,SCED 3.0 Archived Course
+06425,Japanese V,The Japanese V course description has been updated; this code is now archived. Use code 24456.,SCED 3.0 Archived Course
+06426,Japanese for Native Speakers,The Japanese for Native Speakers course description has been updated; this code is now archived. Use code 24457.,SCED 3.0 Archived Course
+06427,Japanese Field Experience,The Japanese Field Experience course description has been updated; this code is now archived. Use code 24458.,SCED 3.0 Archived Course
+06428,Japanese Conversation and Culture,The Japanese Conversation and Culture course description has been updated; this code is now archived. Use code 24459.,SCED 3.0 Archived Course
+06429,Japanese Literature,The Japanese Literature course description has been updated; this code is now archived. Use code 24460.,SCED 3.0 Archived Course
+06430,IB Language A: Literature—Japanese,This code is now archived; use code 24462.,SCED 3.0 Archived Course
+06431,IB Language B—Japanese,This code is now archived; use code 24463.,SCED 3.0 Archived Course
+06432,AP Japanese Language and Culture,This code is now archived; use code 24464.,SCED 3.0 Archived Course
+06433,"IB Language B (Japanese), Middle Years Program",This code is now archived; use code 24466.,SCED 3.0 Archived Course
+06434,IB Language A: Language and Literature—Japanese,This code is now archived; use code 24467.,SCED 3.0 Archived Course
+06435,IB Language Ab Initio—Japanese,This code is now archived; use code 24468.,SCED 3.0 Archived Course
+06440,Korean (prior-to-secondary),The Korean (prior-to-secondary) course description has been updated and should now be coded using 24500 or 24501.,SCED 3.0 Archived Course
+06441,Korean I,The Korean I course description has been updated; this code is now archived. Use code 24502.,SCED 3.0 Archived Course
+06442,Korean II,The Korean II course description has been updated; this code is now archived. Use code 24503.,SCED 3.0 Archived Course
+06443,Korean III,The Korean III course description has been updated; this code is now archived. Use code 24504.,SCED 3.0 Archived Course
+06444,Korean IV,The Korean IV course description has been updated; this code is now archived. Use code 24505.,SCED 3.0 Archived Course
+06445,Korean V,The Korean V course description has been updated; this code is now archived. Use code 24506.,SCED 3.0 Archived Course
+06446,Korean for Native Speakers,The Korean for Native Speakers course description has been updated; this code is now archived. Use code 24507.,SCED 3.0 Archived Course
+06447,Korean Field Experience,The Korean Field Experience course description has been updated; this code is now archived. Use code 24508.,SCED 3.0 Archived Course
+06448,Korean Conversation and Culture,The Korean Conversation and Culture course description has been updated; this code is now archived. Use code 24509.,SCED 3.0 Archived Course
+06449,Korean Literature,The Korean Literature course description has been updated; this code is now archived. Use code 24510.,SCED 3.0 Archived Course
+06450,IB Language A: Literature—Korean,This code is now archived; use code 24512.,SCED 3.0 Archived Course
+06451,IB Language B—Korean,This code is now archived; use code 24513.,SCED 3.0 Archived Course
+06452,"IB Language B (Korean), Middle Years Program",This code is now archived; use code 24516.,SCED 3.0 Archived Course
+06453,IB Language A: Language and Literature—Korean,This code is now archived; use code 24517.,SCED 3.0 Archived Course
+06454,IB Language Ab Initio—Korean,IB Language Ab Initio—Korean courses are no longer offered and have been archived.,SCED 3.0 Archived Course
+06481,East Asian Language I,"East Asian Language II courses are now archived. Use World Language I (Other Language) (24952) for East Asian languages not otherwise described (e.g., Tibetan or Mongolian).",SCED 3.0 Archived Course
+06482,East Asian Language II,"East Asian Language II courses are now archived. Use World Language II (Other Language) (24953) for East Asian languages not otherwise described (e.g., Tibetan or Mongolian).",SCED 3.0 Archived Course
+06483,East Asian Language III,"East Asian Language III courses are now archived. Use World Language III (Other Language) (24954) for East Asian languages not otherwise described (e.g., Tibetan or Mongolian).",SCED 3.0 Archived Course
+06484,East Asian Language IV,"East Asian Language IV courses are now archived. Use World Language IV (Other Language) (24955) for East Asian languages not otherwise described (e.g., Tibetan or Mongolian).",SCED 3.0 Archived Course
+06485,East Asian Language V,"East Asian Language V courses are now archived. Use World Language V (Other Language) (24956) for East Asian languages not otherwise described (e.g., Tibetan or Mongolian).",SCED 3.0 Archived Course
+06486,East Asian Language for Native Speakers,"East Asian Language for Native Speakers are now archived. Use World Language for Native Speakers (Other Language) (24957) for East Asian languages not otherwise described (e.g., Tibetan or Mongolian).",SCED 3.0 Archived Course
+06487,East Asian Language Field Experience,"East Asian Language Field Experience courses are now archived. Use World Language Field Experience (Other Language) (24958) for East Asian languages not otherwise described (e.g., Tibetan or Mongolian).",SCED 3.0 Archived Course
+06488,East Asian Language Conversation and Culture,"East Asian Language Conversation and Culture courses are now archived. Use World Language Conversation and Culture (Other Language) (24959) for East Asian languages not otherwise described (e.g., Tibetan or Mongolian).",SCED 3.0 Archived Course
+06489,East Asian Literature,"East Asian Literature courses are now archived. Use World Language Literature (Other Language) (24960) for East Asian languages not otherwise described (e.g., Tibetan or Mongolian).",SCED 3.0 Archived Course
+06490,IB Language A: Literature—East Asian Language,IB Language A: Literature—East Asian Language courses are now archived. Use the IB Language—World Language (Other Language) course codes.,SCED 3.0 Archived Course
+06491,IB Language B—East Asian Language,IB Language B—East Asian Language courses are now archived. Use the IB Language—World Language (Other Language) course codes.,SCED 3.0 Archived Course
+06492,IB Language A: Language and Literature—East Asian Language,IB Language A: Language and Literature—East Asian Language courses are now archived. Use the IB Language—World Language (Other Language) course codes.,SCED 3.0 Archived Course
+06493,IB Language Ab Initio—East Asian Language,IB Language Ab Initio—East Asian Language courses are now archived. Use the IB Language—World Language (Other Language) course codes.,SCED 3.0 Archived Course
+06499,East Asian Language—Other,East Asian Language—Other courses are now archived. Use World Language (Other Language)—Other (24989).,SCED 3.0 Archived Course
+06500,Vietnamese (prior-to-secondary),The Vietnamese (prior-to-secondary) course description has been updated and should now be coded using 24550 or 24551.,SCED 3.0 Archived Course
+06501,Vietnamese I,The Vietnamese I course description has been updated; this code is now archived. Use code 24552.,SCED 3.0 Archived Course
+06502,Vietnamese II,The Vietnamese II course description has been updated; this code is now archived. Use code 24553.,SCED 3.0 Archived Course
+06503,Vietnamese III,The Vietnamese III course description has been updated; this code is now archived. Use code 24554.,SCED 3.0 Archived Course
+06504,Vietnamese IV,The Vietnamese IV course description has been updated; this code is now archived. Use code 24555.,SCED 3.0 Archived Course
+06505,Vietnamese V,The Vietnamese V course description has been updated; this code is now archived. Use code 24556.,SCED 3.0 Archived Course
+06506,Vietnamese for Native Speakers,The Vietnamese for Native Speakers course description has been updated; this code is now archived. Use code 24557.,SCED 3.0 Archived Course
+06507,Vietnamese Field Experience,The Vietnamese Field Experience course description has been updated; this code is now archived. Use code 24558.,SCED 3.0 Archived Course
+06508,Vietnamese Conversation and Culture,The Vietnamese Conversation and Culture course description has been updated; this code is now archived. Use code 24559.,SCED 3.0 Archived Course
+06509,Vietnamese Literature,The Vietnamese Literature course description has been updated; this code is now archived. Use code 24560.,SCED 3.0 Archived Course
+06510,IB Language A: Literature—Vietnamese,This code is now archived; use code 24562.,SCED 3.0 Archived Course
+06511,IB Language B—Vietnamese,IB Language B—Vietnamese courses are no longer offered and have been archived.,SCED 3.0 Archived Course
+06512,"IB Language B (Vietnamese), Middle Years Program",This code is now archived; use code 24566.,SCED 3.0 Archived Course
+06513,IB Language A: Language and Literature—Vietnamese,This code is now archived; use code 24567.,SCED 3.0 Archived Course
+06514,IB Language Ab Initio—Vietnamese,IB Language Ab Initio—Vietnamese courses are no longer offered and have been archived.,SCED 3.0 Archived Course
+06520,Filipino (prior-to-secondary),The Filipino (prior-to-secondary) course description has been updated and should now be coded using 24600 or 24601.,SCED 3.0 Archived Course
+06521,Filipino I,The Filipino I course description has been updated; this code is now archived. Use code 24602.,SCED 3.0 Archived Course
+06522,Filipino II,The Filipino II course description has been updated; this code is now archived. Use code 24603.,SCED 3.0 Archived Course
+06523,Filipino III,The Filipino III course description has been updated; this code is now archived. Use code 24604.,SCED 3.0 Archived Course
+06524,Filipino IV,The Filipino IV course description has been updated; this code is now archived. Use code 24605.,SCED 3.0 Archived Course
+06525,Filipino V,The Filipino V course description has been updated; this code is now archived. Use code 24606.,SCED 3.0 Archived Course
+06526,Filipino for Native Speakers,The Filipino for Native Speakers course description has been updated; this code is now archived. Use code 24607.,SCED 3.0 Archived Course
+06527,Filipino Field Experience,The Filipino Field Experience course description has been updated; this code is now archived. Use code 24608.,SCED 3.0 Archived Course
+06528,Filipino Conversation and Culture,The Filipino Conversation and Culture course description has been updated; this code is now archived. Use code 24609.,SCED 3.0 Archived Course
+06529,Filipino Literature,The Filipino Literature course description has been updated; this code is now archived. Use code 24610.,SCED 3.0 Archived Course
+06530,IB Language A: Literature—Filipino,This code is now archived; use code 24612.,SCED 3.0 Archived Course
+06531,IB Language B—Filipino,IB Language B—Filipino courses are no longer offered and have been archived.,SCED 3.0 Archived Course
+06532,"IB Language B (Filipino), Middle Years Program",This code is now archived; use code 24616.,SCED 3.0 Archived Course
+06533,IB Language A: Language and Literature—Filipino,This code is now archived; use code 24617.,SCED 3.0 Archived Course
+06534,IB Language Ab Initio—Filipino,IB Language Ab Initio—Filipino courses are no longer offered and have been archived.,SCED 3.0 Archived Course
+06581,Southeast Asian Language I,"Southeast Asian Language I courses are now archived. Use World Langauge I—Other Language (24953) for Southeast Asian languages not otherwise described (e.g., Malay, Thai, and Lao).",sCED 3.0 Archived Course
+06582,Southeast Asian Language II,"Southeast Asian Language II courses are now archived. Use World Language II (Other Language) (24953) for Southeast Asian languages not otherwise described (e.g., Malay, Thai, or Lao).",SCED 3.0 Archived Course
+06583,Southeast Asian Language III,"Southeast Asian Language III courses are now archived. Use World Language III (Other Language) (24954) for Southeast Asian languages not otherwise described (e.g., Malay, Thai, or Lao).",SCED 3.0 Archived Course
+06584,Southeast Asian Language IV,"Southeast Asian Language IV courses are now archived. Use World Language IV (Other Language) (24955) for Southeast Asian languages not otherwise described (e.g., Malay, Thai, or Lao).",SCED 3.0 Archived Course
+06585,Southeast Asian Language V,"Southeast Asian Language V courses are now archived. Use World Language V (Other Language) (24956) for Southeast Asian languages not otherwise described (e.g., Malay, Thai, or Lao).",SCED 3.0 Archived Course
+06586,Southeast Asian Language for Native Speakers,"Southeast Asian Language for Native Speakers are now archived. Use World Language for Native Speakers (Other Language) (24957) for Southeast Asian languages not otherwise described (e.g., Malay, Thai, or Lao).",SCED 3.0 Archived Course
+06587,Southeast Asian Language Field Experience,"Southeast Asian Language Field Experience courses are now archived. Use World Language Field Experience (Other Language) (24958) for Southeast Asian languages not otherwise described (e.g., Malay, Thai, or Lao).",SCED 3.0 Archived Course
+06588,Southeast Asian Language Conversation and Culture,"Southeast Asian Language Conversation and Culture courses are now archived. Use World Language Conversation and Culture (Other Language) (24959) for Southeast Asian languages not otherwise described (e.g., Malay, Thai, or Lao).",SCED 3.0 Archived Course
+06589,Southeast Asian Literature,"Southeast Asian Literature courses are now archived. Use World Language Literature (Other Language) (24960) for Southeast Asian languages not otherwise described (e.g., Malay, Thai, or Lao).",SCED 3.0 Archived Course
+06590,IB Language A: Literature—Southeast Asian Language,IB Language A: Literature—Southeast Asian Language courses are now archived. Use the IB Language—World Language (Other Language) course codes.,SCED 3.0 Archived Course
+06591,IB Language B—Southeast Asian Language,IB Language B—Southeast Asian Language courses are now archived. Use the IB Language—World Language (Other Language) course codes.,SCED 3.0 Archived Course
+06592,IB Language A: Language and Literature—Southeast Asian Language,IB Language A: Language and Literature—Southeast Asian Language courses are now archived. Use the IB Language—World Language (Other Language) course codes.,SCED 3.0 Archived Course
+06593,IB Language Ab Initio—Southeast Asian Language,IB Language Ab Initio—Southeast Asian Language courses are now archived. Use the IB Language—World Language (Other Language) course codes.,SCED 3.0 Archived Course
+06599,Southeast Asian Language—Other,Southeast Asian Language—Other courses are now archived. Use World Language (Other Language)—Other (24989).,SCED 3.0 Archived Course
+06600,Russian (prior-to-secondary),The Russian (prior-to-secondary) course description has been updated and should now be coded using 24650 or 24651.,SCED 3.0 Archived Course
+06601,Russian I,The Russian I course description has been updated; this code is now archived. Use code 24652.,SCED 3.0 Archived Course
+06602,Russian II,The Russian II course description has been updated; this code is now archived. Use code 24653.,SCED 3.0 Archived Course
+06603,Russian III,The Russian III course description has been updated; this code is now archived. Use code 24654.,SCED 3.0 Archived Course
+06604,Russian IV,The Russian IV course description has been updated; this code is now archived. Use code 24655.,SCED 3.0 Archived Course
+06605,Russian V,The Russian V course description has been updated; this code is now archived. Use code 24656.,SCED 3.0 Archived Course
+06606,Russian for Native Speakers,The Russian for Native Speakers course description has been updated; this code is now archived. Use code 24657.,SCED 3.0 Archived Course
+06607,Russian Field Experience,The Russian Field Experience course description has been updated; this code is now archived. Use code 24658.,SCED 3.0 Archived Course
+06608,Russian Conversation and Culture,The Russian Conversation and Culture course description has been updated; this code is now archived. Use code 24659.,SCED 3.0 Archived Course
+06609,Russian Literature,The Russian Literature course description has been updated; this code is now archived. Use code 24660.,SCED 3.0 Archived Course
+06610,IB Language A: Literature—Russian,This code is now archived; use code 24662.,SCED 3.0 Archived Course
+06611,IB Language B—Russian,This code is now archived; use code 24663.,SCED 3.0 Archived Course
+06612,"IB Language B (Russian), Middle Years Program",This code is now archived; use code 24666.,SCED 3.0 Archived Course
+06613,IB Language A: Language and Literature—Russian,This code is now archived; use code 24667.,SCED 3.0 Archived Course
+06614,IB Language Ab Initio—Russian,This code is now archived; use code 24668.,SCED 3.0 Archived Course
+06641,Balto-Slavic Language I,"Balto-Slavic Language I courses are now archived. Use World Language I (Other Language) (24952) for Balto-Slavic languages (e.g., Polish, Armenian, Serbo-Croatian, and Lithuanian).",SCED 3.0 Archived Course
+06642,Balto-Slavic Language II,"Balto-Slavic Language II courses are now archived. Use World Language II (Other Language) (24953) for Balto-Slavic languages (e.g., Polish, Armenian, Serbo-Croatian, or Lithuanian).",SCED 3.0 Archived Course
+06643,Balto-Slavic Language III,"Balto-Slavic Language III courses are now archived. Use World Language III (Other Language) (24954) for Balto-Slavic languages (e.g., Polish, Armenian, Serbo-Croatian, or Lithuanian).",SCED 3.0 Archived Course
+06644,Balto-Slavic Language IV,"Balto-Slavic Language IV courses are now archived. Use World Language IV (Other Language) (24955) for Balto-Slavic languages (e.g., Polish, Armenian, Serbo-Croatian, or Lithuanian).",SCED 3.0 Archived Course
+06645,Balto-Slavic Language V,"Balto-Slavic Language V courses are now archived. Use World Language V (Other Language) (24956) for Balto-Slavic languages (e.g., Polish, Armenian, Serbo-Croatian, or Lithuanian).",SCED 3.0 Archived Course
+06646,Balto-Slavic Language for Native Speakers,"Balto-Slavic Language for Native Speakers are now archived. Use World Language for Native Speakers (Other Language) (24957) for Balto-Slavic languages (e.g., Polish, Armenian, Serbo-Croatian, or Lithuanian).",SCED 3.0 Archived Course
+06647,Balto-Slavic Language Field Experience,"Balto-Slavic Language Field Experience courses are now archived. Use World Language Field Experience (Other Language) (24958) for Balto-Slavic languages (e.g., Polish, Armenian, Serbo-Croatian, or Lithuanian).",SCED 3.0 Archived Course
+06648,Balto-Slavic Language Conversation and Culture,"Balto-Slavic Language Conversation and Culture courses are now archived. Use World Language Conversation and Culture (Other Language) (24959) for Balto-Slavic languages (e.g., Polish, Armenian, Serbo-Croatian, or Lithuanian).",SCED 3.0 Archived Course
+06649,Balto-Slavic Literature,"Balto-Slavic Literature courses are now archived. Use World Language Literature (Other Language) (24960) for Balto-Slavic languages (e.g., Polish, Armenian, Serbo-Croatian, or Lithuanian).",SCED 3.0 Archived Course
+06650,IB Language A: Literature—Balto-Slavic Language,IB Language A: Literature—Balto-Slavic Language courses are now archived. Use the IB Language—World Language (Other Language) course codes.,SCED 3.0 Archived Course
+06651,IB Language B—Balto-Slavic Language,IB Language B—Balto-Slavic Language courses are now archived. Use the IB Language—World Language (Other Language) course codes.,SCED 3.0 Archived Course
+06652,IB Language A: Language and Literature—Balto-Slavic Language,IB Language A: Language and Literature—Balto-Slavic Language courses are now archived. Use the IB Language—World Language (Other Language) course codes.,SCED 3.0 Archived Course
+06653,IB Language Ab Initio—Balto-Slavic Language,IB Language Ab Initio—Balto-Slavic Language courses are now archived. Use the IB Language—World Language (Other Language) course codes.,SCED 3.0 Archived Course
+06659,Balto-Slavic Language—Other,Balto-Slavic Language—Other courses are now archived. Use World Language (Other Language)—Other (24989).,SCED 3.0 Archived Course
+06661,Turkic/Ural-Altaic Language I,"Turkic/Ural-Altaic Language I courses are now archived. Use World Language I (Other Language) (24952) for Turkic/Ural-Altaic languages (e.g., Turkish, Finnish, and Hungarian).",SCED 3.0 Archived Course
+06662,Turkic/Ural-Altaic Language II,"Turkic/Ural-Altaic Language II courses are now archived. Use World Language II (Other Language) (24953) for Turkic/Ural-Altaic languages (e.g., Turkish, Finnish, or Hungarian).",SCED 3.0 Archived Course
+06663,Turkic/Ural-Altaic Language III,"Turkic/Ural-Altaic Language III courses are now archived. Use World Language III (Other Language) (24954) for Turkic/Ural-Altaic languages (e.g., Turkish, Finnish, or Hungarian).",SCED 3.0 Archived Course
+06664,Turkic/Ural-Altaic Language IV,"Turkic/Ural-Altaic Language IV courses are now archived. Use World Language IV (Other Language) (24955) for Turkic/Ural-Altaic languages (e.g., Turkish, Finnish, or Hungarian).",SCED 3.0 Archived Course
+06665,Turkic/Ural-Altaic Language V,"Turkic/Ural-Altaic Language V courses are now archived. Use World Language V (Other Language) (24956) for Turkic/Ural-Altaic languages (e.g., Turkish, Finnish, or Hungarian).",SCED 3.0 Archived Course
+06666,Turkic/Ural-Altaic Language for Native Speakers,"Turkic/Ural-Altaic Language for Native Speakers are now archived. Use World Language for Native Speakers (Other Language) (24957) for Turkic/Ural-Altaic languages (e.g., Turkish, Finnish, or Hungarian).",SCED 3.0 Archived Course
+06667,Turkic/Ural-Altaic Language Field Experience,"Turkic/Ural-Altaic Language Field Experience courses are now archived. Use World Language Field Experience (Other Language) (24958) for Turkic/Ural-Altaic languages (e.g., Turkish, Finnish, or Hungarian).",SCED 3.0 Archived Course
+06668,Turkic/Ural-Altaic Language Conversation and Culture,"Turkic/Ural-Altaic Language Conversation and Culture courses are now archived. Use World Language Conversation and Culture (Other Language) (24959) for Turkic/Ural-Altaic languages (e.g., Turkish, Finnish, or Hungarian).",SCED 3.0 Archived Course
+06669,Turkic/Ural-Altaic Literature,"Turkic/Ural-Altaic Literature courses are now archived. Use World Language Literature (Other Language) (24960) for Turkic/Ural-Altaic languages (e.g., Turkish, Finnish, or Hungarian).",SCED 3.0 Archived Course
+06670,IB Language A: Literature—Turkic/Ural-Altaic Language,IB Language A: Literature—Turkic/Ural-Altaic Language courses are now archived. Use the IB Language—World Language (Other Language) course codes.,SCED 3.0 Archived Course
+06671,IB Language B—Turkic/Ural-Altaic Language,IB Language B—Turkic/Ural-Altaic Language courses are now archived. Use the IB Language—World Language (Other Language) course codes.,SCED 3.0 Archived Course
+06672,IB Language A: Language and Literature—Turkic/Ural-Altaic Language,IB Language A: Language and Literature—Turkic/Ural-Altaic Language courses are now archived. Use the IB Language—World Language (Other Language) course codes.,SCED 3.0 Archived Course
+06673,IB Language Ab Initio—Turkic/Ural-Altaic Language,IB Language Ab Initio—Turkic/Ural-Altaic Language courses are now archived. Use the IB Language—World Language (Other Language) course codes.,SCED 3.0 Archived Course
+06679,Turkic/Ural-Altaic Language—Other,Turkic/Ural-Altaic Language—Other courses are now archived. Use World Language (Other Language)—Other (24989).,SCED 3.0 Archived Course
+06681,Iranian/Persian Language I,"Iranian/Persian Language I courses are now archived. Use World Language I (Other Language) (24952) for Iranian/Persian languages (e.g., Persian, Kurdish, or Pashto).",SCED 3.0 Archived Course
+06682,Iranian/Persian Language II,"Iranian/Persian Language II courses are now archived. Use World Language II (Other Language) (24953) for Iranian/Persian languages (e.g., Persian, Kurdish, or Pashto).",SCED 3.0 Archived Course
+06683,Iranian/Persian Language III,"Iranian/Persian Language III courses are now archived. Use World Language III (Other Language) (24954) for Iranian/Persian languages (e.g., Persian, Kurdish, or Pashto).",SCED 3.0 Archived Course
+06684,Iranian/Persian Language IV,"Iranian/Persian Language IV courses are now archived. Use World Language IV (Other Language) (24955) for Iranian/Persian languages (e.g., Persian, Kurdish, or Pashto).",SCED 3.0 Archived Course
+06685,Iranian/Persian Language V,"Iranian/Persian Language V courses are now archived. Use World Language V (Other Language) (24956) for Iranian/Persian languages (e.g., Persian, Kurdish, or Pashto).",SCED 3.0 Archived Course
+06686,Iranian/Persian Language for Native Speakers,"Iranian/Persian Language for Native Speakers are now archived. Use World Language for Native Speakers (Other Language) (24957) for Iranian/Persian languages (e.g., Persian, Kurdish, or Pashto).",SCED 3.0 Archived Course
+06687,Iranian/Persian Language Field Experience,"Iranian/Persian Language Field Experience courses are now archived. Use World Language Field Experience (Other Language) (24958) for Iranian/Persian languages (e.g., Persian, Kurdish, or Pashto).",SCED 3.0 Archived Course
+06688,Iranian/Persian Language Conversation and Culture,"Iranian/Persian Language Conversation and Culture courses are now archived. Use World Language Conversation and Culture (Other Language) (24959) for Iranian/Persian languages (e.g., Persian, Kurdish, or Pashto).",SCED 3.0 Archived Course
+06689,Iranian/Persian Literature,"Iranian/Persian Literature courses are now archived. Use World Language Literature (Other Language) (24960) for Iranian/Persian languages (e.g., Persian, Kurdish, or Pashto).",SCED 3.0 Archived Course
+06690,IB Language A: Literature—Iranian/Persian,IB Language A: Literature—Iranian/Persian Language courses are now archived. Use the IB Language—World Language (Other Language) course codes.,SCED 3.0 Archived Course
+06691,IB Language B—Iranian/Persian Language,IB Language B—Iranian/Persian Language courses are now archived. Use the IB Language—World Language (Other Language) course codes.,SCED 3.0 Archived Course
+06692,IB Language A: Language and Literature—Iranian/Persian,IB Language A: Language and Literature—Iranian/Persian Language courses are now archived. Use the IB Language—World Language (Other Language) course codes.,SCED 3.0 Archived Course
+06693,IB Language Ab Initio—Iranian/Persian Language,IB Language Ab Initio—Iranian/Persian Language courses are now archived. Use the IB Language—World Language (Other Language) course codes.,SCED 3.0 Archived Course
+06699,Iranian/Persian Language—Other,Iranian/Persian Language—Other courses are now archived. Use World Language (Other Language)—Other (24989).,SCED 3.0 Archived Course
+06700,Hebrew (prior-to-secondary),The Hebrew (prior-to-secondary) course description has been updated and should now be coded using 24700 or 24701.,SCED 3.0 Archived Course
+06701,Hebrew I,The Hebrew I course description has been updated; this code is now archived. Use code 24702.,SCED 3.0 Archived Course
+06702,Hebrew II,The Hebrew II course description has been updated; this code is now archived. Use code 24703.,SCED 3.0 Archived Course
+06703,Hebrew III,The Hebrew III course description has been updated; this code is now archived. Use code 24704.,SCED 3.0 Archived Course
+06704,Hebrew IV,The Hebrew IV course description has been updated; this code is now archived. Use code 24705.,SCED 3.0 Archived Course
+06705,Hebrew V,The Hebrew V course description has been updated; this code is now archived. Use code 24706.,SCED 3.0 Archived Course
+06706,Hebrew for Native Speakers,The Hebrew for Native Speakers course description has been updated; this code is now archived. Use code 24707.,SCED 3.0 Archived Course
+06707,Hebrew Field Experience,The Hebrew Field Experience course description has been updated; this code is now archived. Use code 24708.,SCED 3.0 Archived Course
+06708,Hebrew Conversation and Culture,The Hebrew Conversation and Culture course description has been updated; this code is now archived. Use code 24709.,SCED 3.0 Archived Course
+06709,Hebrew Literature,The Hebrew Literature course description has been updated; this code is now archived. Use code 24710.,SCED 3.0 Archived Course
+06710,IB Language A: Literature—Hebrew,This code is now archived; use code 24712.,SCED 3.0 Archived Course
+06711,IB Language B—Hebrew,This code is now archived; use code 24713.,SCED 3.0 Archived Course
+06712,IB Classical Languages—Hebrew,IB Classical Languages—Hebrew courses are no longer offered and have been archived.,SCED 3.0 Archived Course
+06713,"IB Language B (Hebrew), Middle Years Program",This code is now archived; use code 24716.,SCED 3.0 Archived Course
+06714,IB Language A: Language and Literature—Hebrew,This code is now archived; use code 24717.,SCED 3.0 Archived Course
+06715,IB Language Ab Initio—Hebrew,IB Language Ab Initio—Hebrew courses are no longer offered and have been archived.,SCED 3.0 Archived Course
+06720,Arabic (prior-to-secondary),The Arabic (prior-to-secondary) course description has been updated and should now be coded using 24750 or 24751.,SCED 3.0 Archived Course
+06721,Arabic I,The Arabic I course description has been updated; this code is now archived. Use code 24752.,SCED 3.0 Archived Course
+06722,Arabic II,The Arabic II course description has been updated; this code is now archived. Use code 24753.,SCED 3.0 Archived Course
+06723,Arabic III,The Arabic III course description has been updated; this code is now archived. Use code 24754.,SCED 3.0 Archived Course
+06724,Arabic IV,The Arabic IV course description has been updated; this code is now archived. Use code 24755.,SCED 3.0 Archived Course
+06725,Arabic V,The Arabic V course description has been updated; this code is now archived. Use code 24756.,SCED 3.0 Archived Course
+06726,Arabic for Native Speakers,The Arabic for Native Speakers course description has been updated; this code is now archived. Use code 24757.,SCED 3.0 Archived Course
+06727,Arabic Field Experience,The Arabic Field Experience course description has been updated; this code is now archived. Use code 24758.,SCED 3.0 Archived Course
+06728,Arabic Conversation and Culture,The Arabic Conversation and Culture course description has been updated; this code is now archived. Use code 24759.,SCED 3.0 Archived Course
+06729,Arabic Literature,The Arabic Literature course description has been updated; this code is now archived. Use code 24760.,SCED 3.0 Archived Course
+06730,IB Language A: Literature—Arabic,This code is now archived; use code 24762.,SCED 3.0 Archived Course
+06731,IB Language B—Arabic,This code is now archived; use code 24763.,SCED 3.0 Archived Course
+06732,IB Classical Languages—Arabic,IB Classical Languages—Arabic courses are no longer offered and have been archived.,SCED 3.0 Archived Course
+06733,"IB Language B (Arabic), Middle Years Program",This code is now archived; use code 24766.,SCED 3.0 Archived Course
+06734,IB Language A: Language and Literature—Arabic,This code is now archived; use code 24767.,SCED 3.0 Archived Course
+06735,IB Language Ab Initio—Arabic,This code is now archived; use code 24768.,SCED 3.0 Archived Course
+06759,Semitic and Near/Middle Eastern Languages—Other,Semitic and Near/Middle Eastern Languages—Other courses are now archived. Use World Language (Other Language)—Other (24989) for any Semitic and Near/Middle Eastern language courses not described elsewhere.,SCED 3.0 Archived Course
+06760,Swahili (prior-to-secondary),The Swahili (prior-to-secondary) course description has been updated and should now be coded using 24800 or 24801.,SCED 3.0 Archived Course
+06761,Swahili I,The Swahili I course description has been updated; this code is now archived. Use code 24802.,SCED 3.0 Archived Course
+06762,Swahili II,The Swahili II course description has been updated; this code is now archived. Use code 24803.,SCED 3.0 Archived Course
+06763,Swahili III,The Swahili III course description has been updated; this code is now archived. Use code 24804.,SCED 3.0 Archived Course
+06764,Swahili IV,The Swahili IV course description has been updated; this code is now archived. Use code 24805.,SCED 3.0 Archived Course
+06765,Swahili V,The Swahili V course description has been updated; this code is now archived. Use code 24806.,SCED 3.0 Archived Course
+06766,Swahili for Native Speakers,The Swahili for Native Speakers course description has been updated; this code is now archived. Use code 24807.,SCED 3.0 Archived Course
+06767,Swahili Field Experience,The Swahili Field Experience course description has been updated; this code is now archived. Use code 24808.,SCED 3.0 Archived Course
+06768,Swahili Conversation and Culture,The Swahili Conversation and Culture course description has been updated; this code is now archived. Use code 24809.,SCED 3.0 Archived Course
+06769,Swahili Literature,The Swahili Literature course description has been updated; this code is now archived. Use code 24810.,SCED 3.0 Archived Course
+06770,IB Language A: Literature—Swahili,This code is now archived; use code 24812.,SCED 3.0 Archived Course
+06771,IB Language B—Swahili,IB Language B—Swahili courses are no longer offered and have been archived.,SCED 3.0 Archived Course
+06772,"IB Language B (Swahili), Middle Years Program",This code is now archived; use code 24816.,SCED 3.0 Archived Course
+06773,IB Language A: Language and Literature—Swahili,This code is now archived; use code 24817.,SCED 3.0 Archived Course
+06774,IB Language Ab Initio—Swahili,This code is now archived; use code 24818.,SCED 3.0 Archived Course
+06781,Non-Semitic African Language I,"Non-Semitic African Language I courses are now archived. Use World Langauge I—Other Language (24953) for Non-Semitic African languages not otherwise described (e.g., Ibo, Yoruba, or Amharic).",SCED 3.0 Archived Course
+06782,Non-Semitic African Language II,"Non-Semitic African Language II courses are now archived. Use World Language II (Other Language) (24953) for Non-Semitic African languages not otherwise described (e.g., Ibo, Yoruba, or Amharic).",SCED 3.0 Archived Course
+06783,Non-Semitic African Language III,"Non-Semitic African Language III courses are now archived. Use World Language III (Other Language) (24954) for Non-Semitic African languages not otherwise described (e.g., Ibo, Yoruba, or Amharic).",SCED 3.0 Archived Course
+06784,Non-Semitic African Language IV,"Non-Semitic African Language IV courses are now archived. Use World Language IV (Other Language) (24955) for Non-Semitic African languages not otherwise described (e.g., Ibo, Yoruba, or Amharic).",SCED 3.0 Archived Course
+06785,Non-Semitic African Language V,"Non-Semitic African Language V courses are now archived. Use World Language V (Other Language) (24956) for Non-Semitic African languages not otherwise described (e.g., Ibo, Yoruba, or Amharic).",SCED 3.0 Archived Course
+06786,Non-Semitic African Language for Native Speakers,"Non-Semitic African Language for Native Speakers are now archived. Use World Language for Native Speakers (Other Language) (24957) for Non-Semitic African languages not otherwise described (e.g., Ibo, Yoruba, or Amharic).",SCED 3.0 Archived Course
+06787,Non-Semitic African Language Field Experience,"Non-Semitic African Language Field Experience courses are now archived. Use World Language Field Experience (Other Language) (24958) for Non-Semitic African languages not otherwise described (e.g., Ibo, Yoruba, or Amharic).",SCED 3.0 Archived Course
+06788,Non-Semitic African Language Conversation and Culture,"Non-Semitic African Language Conversation and Culture courses are now archived. Use World Language Conversation and Culture (Other Language) (24959) for Non-Semitic African languages not otherwise described (e.g., Ibo, Yoruba, or Amharic).",SCED 3.0 Archived Course
+06789,Non-Semitic African Literature,"Non-Semitic African Literature courses are now archived. Use World Language Literature (Other Language) (24960) for Non-Semitic African languages not otherwise described (e.g., Ibo, Yoruba, or Amharic).",SCED 3.0 Archived Course
+06790,IB Language A: Literature—Non-Semitic African Language,IB Language A: Literature—Non-Semitic African Language courses are now archived. Use the IB Language—World Language (Other Language) course codes.,SCED 3.0 Archived Course
+06791,IB Language B—Non-Semitic African Language,IB Language B—Non-Semitic African Language courses are now archived. Use the IB Language—World Language (Other Language) course codes.,SCED 3.0 Archived Course
+06792,IB Language A: Language and Literature—Non-Semitic African Language,IB Language A: Language and Literature—Non-Semitic African Language courses are now archived. Use the IB Language—World Language (Other Language) course codes.,SCED 3.0 Archived Course
+06793,IB Language Ab Initio—Non-Semitic African Language,IB Language Ab Initio—Non-Semitic African Language courses are now archived. Use the IB Language—World Language (Other Language) course codes.,SCED 3.0 Archived Course
+06799,Non-Semitic African Language—Other,Non-Semitic African Language—Other courses are now archived. Use World Language (Other Language)—Other (24989).,SCED 3.0 Archived Course
+06800,American Sign Language (prior-to-secondary),The American Sign Language (prior-to-secondary) course description has been updated and should now be coded using 24850 or 24851.,SCED 3.0 Archived Course
+06801,American Sign Language I,The American Sign Language I course description has been updated; this code is now archived. Use code 24852.,SCED 3.0 Archived Course
+06802,American Sign Language II,The American Sign Language II course description has been updated; this code is now archived. Use code 24853.,SCED 3.0 Archived Course
+06803,American Sign Language III,The American Sign Language III course description has been updated; this code is now archived. Use code 24854.,SCED 3.0 Archived Course
+06804,American Sign Language IV,The American Sign Language IV course description has been updated; this code is now archived. Use code 24855.,SCED 3.0 Archived Course
+06805,American Sign Language V,The American Sign Language V course description has been updated; this code is now archived. Use code 24856.,SCED 3.0 Archived Course
+06806,"IB Language B (American Sign Language), Middle Years Program",This code is now archived; use code 24866.,SCED 3.0 Archived Course
+06819,American Sign Language—Other,This code is now archived; use code 24899.,SCED 3.0 Archived Course
+06820,American Indian Language (prior-to-secondary),The American Indian Language (prior-to-secondary) course description has been updated and should now be coded using 24900 or 24901.,SCED 3.0 Archived Course
+06821,American Indian Language I,The American Indian Language I course description has been updated; this code is now archived. Use code 24902.,SCED 3.0 Archived Course
+06822,American Indian Language II,The American Indian Language II course description has been updated; this code is now archived. Use code 24903.,SCED 3.0 Archived Course
+06823,American Indian Language III,The American Indian Language III course description has been updated; this code is now archived. Use code 24904.,SCED 3.0 Archived Course
+06824,American Indian Language IV,The American Indian Language IV course description has been updated; this code is now archived. Use code 24905.,SCED 3.0 Archived Course
+06825,American Indian Language V,The American Indian Language V course description has been updated; this code is now archived. Use code 24906.,SCED 3.0 Archived Course
+06826,American Indian Language for Native Speakers,The American Indian Language for Native Speakers course description has been updated; this code is now archived. Use code 24907.,SCED 3.0 Archived Course
+06827,American Indian Language Field Experience,The American Indian Language Field Experience course description has been updated; this code is now archived. Use code 24908.,SCED 3.0 Archived Course
+06828,American Indian Language Conversation and Culture,The American Indian Language Conversation and Culture course description has been updated; this code is now archived. Use code 24909.,SCED 3.0 Archived Course
+06829,American Indian Literature,The American Indian Language Literature course description has been updated; this code is now archived. Use code 24910.,SCED 3.0 Archived Course
+06830,IB Language A: Literature—American Indian Language,This code is now archived; use code 24912.,SCED 3.0 Archived Course
+06831,IB Language B—American Indian Language,This code is now archived; use code 24913.,SCED 3.0 Archived Course
+06832,"IB Language B (American Indian Language), Middle Years Program",This code is now archived; use code 24916.,SCED 3.0 Archived Course
+06833,IB Language A: Language and Literature—American Indian Language,This code is now archived; use code 24917.,SCED 3.0 Archived Course
+06834,IB Language Ab Initio—American Indian Language,IB Language Ab Initio—American Indian language courses are no longer offered and have been archived.,SCED 3.0 Archived Course
+06839,American Indian Language—Other,This code is now archived; use code 24949.,SCED 3.0 Archived Course
+06841,Indic Language I,"Indic Language I courses are now archived. Use World Language I (Other Language) (24952) for Indic languages (e.g., Hindi, Urdu, Panjabi, and Romany).",SCED 3.0 Archived Course
+06842,Indic Language II,"Indic Language II courses are now archived. Use World Language II (Other Language) (24953) for Indic languages (e.g., Hindi, Urdu, Panjabi, or Romany).",SCED 3.0 Archived Course
+06843,Indic Language III,"Indic Language III courses are now archived. Use World Language III (Other Language) (24954) for Indic languages (e.g., Hindi, Urdu, Panjabi, or Romany).",SCED 3.0 Archived Course
+06844,Indic Language IV,"Indic Language IV courses are now archived. Use World Language IV (Other Language) (24955) for Indic languages (e.g., Hindi, Urdu, Panjabi, or Romany).",SCED 3.0 Archived Course
+06845,Indic Language V,"Indic Language V courses are now archived. Use World Language V (Other Language) (24956) for Indic languages (e.g., Hindi, Urdu, Panjabi, or Romany).",SCED 3.0 Archived Course
+06846,Indic Language for Native Speakers,"Indic Language for Native Speakers are now archived. Use World Language for Native Speakers (Other Language) (24957) for Indic languages (e.g., Hindi, Urdu, Panjabi, or Romany).",SCED 3.0 Archived Course
+06847,Indic Language Field Experience,"Indic Language Field Experience courses are now archived. Use World Language Field Experience (Other Language) (24958) for Indic languages (e.g., Hindi, Urdu, Panjabi, or Romany).",SCED 3.0 Archived Course
+06848,Indic Language Conversation and Culture,"Indic Language Conversation and Culture courses are now archived. Use World Language Conversation and Culture (Other Language) (24959) for Indic languages (e.g., Hindi, Urdu, Panjabi, or Romany).",SCED 3.0 Archived Course
+06849,Indic Literature,"Indic Literature courses are now archived. Use World Language Literature (Other Language) (24960) for Indic languages (e.g., Hindi, Urdu, Panjabi, or Romany).",SCED 3.0 Archived Course
+06850,IB Language A: Literature—Indic Language,IB Language A: Literature—Indic Language courses are now archived. Use the IB Language—World Language (Other Language) course codes.,SCED 3.0 Archived Course
+06851,IB Language B—Indic Language,IB Language B—Indic Language courses are now archived. Use the IB Language—World Language (Other Language) course codes.,SCED 3.0 Archived Course
+06852,IB Language A: Language and Literature—Indic Language,IB Language A: Language and Literature—Indic Language courses are now archived. Use the IB Language—World Language (Other Language) course codes.,SCED 3.0 Archived Course
+06853,IB Language Ab Initio—Indic Language,IB Language Ab Initio—Indic Language courses are now archived. Use the IB Language—World Language (Other Language) course codes.,SCED 3.0 Archived Course
+06859,Indic Language—Other,Indic Language—Other courses are now archived. Use World Language (Other Language)—Other (24989).,SCED 3.0 Archived Course
+06861,Malayo-Polynesian Language I,"Malayo-Polynesian Language I courses are now archived. Use World Language I (Other Language) (24952) for Malayo-Polynesian languages (e.g., Malay, Indonesian, Hawaiian, and Samoan).",SCED 3.0 Archived Course
+06862,Malayo-Polynesian Language II,"Malayo-Polynesian Language II courses are now archived. Use World Language II (Other Language) (24953) for Malayo-Polynesian languages (e.g., Malay, Indonesian, Hawaiian, or Samoan).",SCED 3.0 Archived Course
+06863,Malayo-Polynesian Language III,"Malayo-Polynesian Language III courses are now archived. Use World Language III (Other Language) (24954) for Malayo-Polynesian languages (e.g., Malay, Indonesian, Hawaiian, or Samoan).",SCED 3.0 Archived Course
+06864,Malayo-Polynesian Language IV,"Malayo-Polynesian Language IV courses are now archived. Use World Language IV (Other Language) (24955) for Malayo-Polynesian languages (e.g., Malay, Indonesian, Hawaiian, or Samoan).",SCED 3.0 Archived Course
+06865,Malayo-Polynesian Language V,"Malayo-Polynesian Language V courses are now archived. Use World Language V (Other Language) (24956) for Malayo-Polynesian languages (e.g., Malay, Indonesian, Hawaiian, or Samoan).",SCED 3.0 Archived Course
+06866,Malayo-Polynesian Language for Native Speakers,"Malayo-Polynesian Language for Native Speakers are now archived. Use World Language for Native Speakers (Other Language) (24957) for Malayo-Polynesian languages (e.g., Malay, Indonesian, Hawaiian, or Samoan).",SCED 3.0 Archived Course
+06867,Malayo-Polynesian Language Field Experience,"Malayo-Polynesian Language Field Experience courses are now archived. Use World Language Field Experience (Other Language) (24958) for Malayo-Polynesian languages (e.g., Malay, Indonesian, Hawaiian, or Samoan).",SCED 3.0 Archived Course
+06868,Malayo-Polynesian Language Conversation and Culture,"Malayo-Polynesian Language Conversation and Culture courses are now archived. Use World Language Conversation and Culture (Other Language) (24959) for Malayo-Polynesian languages (e.g., Malay, Indonesian, Hawaiian, or Samoan).",SCED 3.0 Archived Course
+06869,Malayo-Polynesian Literature,"Malayo-Polynesian Literature courses are now archived. Use World Language Literature (Other Language) (24960) for Malayo-Polynesian languages (e.g., Malay, Indonesian, Hawaiian, or Samoan).",SCED 3.0 Archived Course
+06870,IB Language A: Literature—Malayo-Polynesian Language,IB Language A: Literature—Malayo-Polynesian Language courses are now archived. Use the IB Language—World Language (Other Language) course codes.,SCED 3.0 Archived Course
+06871,IB Language B—Malayo-Polynesian Language,IB Language B—Malayo-Polynesian Language courses are now archived. Use the IB Language—World Language (Other Language) course codes.,SCED 3.0 Archived Course
+06872,IB Language A: Language and Literature—Malayo-Polynesian Language,IB Language A: Language and Literature—Malayo-Polynesian Language courses are now archived. Use the IB Language—World Language (Other Language) course codes.,SCED 3.0 Archived Course
+06873,IB Language Ab Initio—Malayo-Polynesian Language,IB Language Ab Initio—Malayo-Polynesian Language courses are now archived. Use the IB Language—World Language (Other Language) course codes.,SCED 3.0 Archived Course
+06879,Malayo-Polynesian Language—Other,Malayo-Polynesian Language—Other courses are now archived. Use World Language (Other Language)—Other (24989).,SCED 3.0 Archived Course
+06995,Foreign Language and Literature—Aide,This code is now archived; use code 24995.,SCED 3.0 Archived Course
+06997,Foreign Language and Literature—Independent Study,This code is now archived; use code 24997.,SCED 3.0 Archived Course
+06998,Foreign Language and Literature—Workplace Experience,This code is now archived; use code 24998.,SCED 3.0 Archived Course
+06999,Foreign Language and Literature—Other,This code is now archived; use code 24999.,SCED 3.0 Archived Course
+08007,Adapted Physical Education,This code is now archived. Select a code from the remaining Physical Education series of courses.,SCED 3.0 Archived Course
+08054,Special Needs Health Education,This code is now archived. Select a code from the remaining Health Education series of courses.,SCED 3.0 Archived Course
+10017,PLTW Simulation and Modeling,This code is now archived. Select a code from the remaining PLTW Computer Science courses.,SCED 4.0 Archived Course
+10018,PLTW Artificial Intelligence,This code is now archived. Select a code from the remaining PLTW Computer Science courses.,SCED 4.0 Archived Course
+10158,AP Computer Science AB,AP Computer Science AB courses are no longer offered and this code is now archived. See course description for AP Computer Science A (10157) to code existing courses.,SCED 1.0 Archived Course
+18503,Forestry Harvesting,Forestry Harvesting courses are now archived. See the course description for Forestry Management (18502) to code existing courses.,SCED 1.0 Archived Course
+21020,PLTW Biological Engineering,This code is now archived. Select a code from the remaining PLTW Engineering courses.,SCED 4.0 Archived Course
+22106,Seminar,This code is now archived; use code 25001.,SCED 11.0 Archived Course
+22109,IB Extended Essay,This code is now archived; use code 25002.,SCED 11.0 Archived Course
+22110,AP Seminar,This code is now archived; use code 25003.,SCED 11.0 Archived Course
+22111,IB Approaches to Learning,IB Approaches to Learning courses are no longer offered and this code is now archived.,SCED 8.0 Archived Course
+22112,AP Research,This code is now archived; use code 25004.,SCED 11.0 Archived Course
+22160,Data Literacy,This code is now archived; use code 25051.,SCED 11.0 Archived Course
+22161,Data Science,This code is now archived; use code 25052.,SCED 11.0 Archived Course
+22162,Data Science Applications,This code is now archived; use code 25053.,SCED 11.0 Archived Course
+22201,Family and Consumer Science—Comprehensive,Family and Consumer Science—Comprehensive courses are now coded to 19251.,SCED 2.0 Archived Course
+22202,Food and Nutrition,Food and Nutrition courses are now coded to 19252.,SCED 2.0 Archived Course
+22203,Food Science,Food Science courses are now coded to 19254.,SCED 2.0 Archived Course
+22204,Child Development/Parenting,Child Development/Parenting courses are now coded to 19255.,SCED 2.0 Archived Course
+22205,Clothing/Sewing,Clothing/Sewing courses are now coded to 19256.,SCED 2.0 Archived Course
+22206,Life Skills,Life Skills courses are now coded to 19257.,SCED 2.0 Archived Course
+22207,Self-Management,Self-Management courses are now coded to 19258.,SCED 2.0 Archived Course
+22208,Family Living,Family Living courses are now coded to 19259.,SCED 2.0 Archived Course
+22209,Personal Development,Personal Development courses are now coded to 19260.,SCED 2.0 Archived Course
+22210,Consumer Economics/Personal Finance,Consumer Economics/Personal Finance courses are now coded to 19262.,SCED 2.0 Archived Course
+22211,Home Décor,Home Décor courses are now coded to 19263.,SCED 2.0 Archived Course
+22245,Family and Consumer Science—Aide,Family and Consumer Science—Aide courses are now coded to 19295.,SCED 2.0 Archived Course
+22247,Family and Consumer Science—Independent Study,Family and Consumer Science—Independent Study courses are now coded to 19298.,SCED 2.0 Archived Course
+22249,Family and Consumer Science—Other,Family and Consumer Science—Other are now coded to 19299.,SCED 2.0 Archived Course
+24567,IB Language A: Language and Literature—Vietnamese,IB Language A: Language and Literature—Vietnamese courses are no longer offered and have been archived.,SCED 7.0 Archived Course
+24617,IB Language A: Language and Literature—Filipino,IB Language A: Language and Literature—Filipino courses are no longer offered and have been archived.,SCED 7.0 Archived Course
+24717,IB Language A: Language and Literature—Hebrew,IB Language A: Language and Literature—Hebrew courses are no longer offered and have been archived.,SCED 7.0 Archived Course
+24817,IB Language A: Language and Literature—Swahili,IB Language A: Language and Literature—Swahili courses are no longer offered and have been archived.,SCED 7.0 Archived Course
+24912,IB Language A: Literature—American Indian Language,IB Language A: Literature—American Indian Language courses are no longer offered and have been archived.,SCED 7.0 Archived Course
+24913,IB Language B—American Indian Language,IB Language B—American Indian Language courses are no longer offered and have been archived.,SCED 7.0 Archived Course
+24917,IB Language A: Language and Literature—American Indian Language,IB Language A: Language and Literature—American Indian Language courses are no longer offered and have been archived.,SCED 7.0 Archived Course

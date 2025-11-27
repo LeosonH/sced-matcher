@@ -1,0 +1,62 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sced-matcher"
+dynamic = ["version"]
+description = "Match K-12 course names and descriptions to NCES SCED codes"
+readme = "README.md"
+license = "MPL-2.0"
+license-files = ["LICENSE.txt"]
+authors = [{ name = "Leoson Hoay", email = "leoson.public@gmail.com" }]
+requires-python = ">=3.10"
+dependencies = [
+    "google-genai>=1.30",
+    "pandas>=2.0",
+    "python-dotenv>=1.0",
+]
+keywords = ["SCED", "NCES", "education", "K-12", "course codes", "LLM", "gemini", "claude", "openai"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Education",
+    "Intended Audience :: Science/Research",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Education",
+    "Typing :: Typed",
+]
+
+[project.optional-dependencies]
+anthropic = ["anthropic>=1.0"]
+openai = ["openai>=1.99"]
+all = ["sced-matcher[anthropic,openai]"]
+dev = ["sced-matcher[all]", "pytest>=8", "build", "openpyxl"]
+
+[project.scripts]
+sced-matcher = "sced_matcher.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/LeosonH/sced-matcher"
+Source = "https://github.com/LeosonH/sced-matcher"
+Issues = "https://github.com/LeosonH/sced-matcher/issues"
+Changelog = "https://github.com/LeosonH/sced-matcher/blob/main/CHANGELOG.md"
+"SCED (NCES)" = "https://nces.ed.gov/forum/sced.asp"
+
+[tool.setuptools.packages.find]
+include = ["sced_matcher*"]
+
+[tool.setuptools.dynamic]
+version = { attr = "sced_matcher.__version__" }
+
+[tool.setuptools.package-data]
+sced_matcher = ["data/*.csv", "py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

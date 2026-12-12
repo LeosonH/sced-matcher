@@ -14,6 +14,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - `process_dataframe()` adds `SCED_Course_Title`, `SCED_Confidence` and `SCED_Rationale`
   columns. Unmatched rows are now empty instead of `"N/A"`.
 - Empty descriptions (NaN) are no longer sent as the text "nan".
+- A `.env` file is now read from the working folder. Before, it was only found when it sat
+  next to the installed package.
 - Python 3.10 or newer is required.
 - Logging replaces print statements.
 - Packaging moved from `setup.py` to `pyproject.toml`, with project URLs.

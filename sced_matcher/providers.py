@@ -239,10 +239,12 @@ def get_provider(name: str | None = None, **kwargs: Any) -> LLM:
 
 def _load_dotenv() -> None:
     try:
-        from dotenv import load_dotenv
+        from dotenv import find_dotenv, load_dotenv
     except ImportError:
         return
-    load_dotenv()
+    # usecwd: search from the working folder (and up). Without it python-dotenv
+    # searches from this installed file's folder, which never holds the user's .env.
+    load_dotenv(find_dotenv(usecwd=True))
 
 
 def _without_additional_properties(schema: dict) -> dict:

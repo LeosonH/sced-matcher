@@ -3,7 +3,6 @@
 Match K-12 course names and descriptions to standardized NCES
 [School Courses for the Exchange of Data (SCED)](https://nces.ed.gov/forum/sced.asp) codes.
 
-- Ships with the official **SCED version 13.0** code list (1,791 current codes, plus archived codes).
 - Uses a language model to choose the code: Google Gemini (default), Anthropic Claude, OpenAI, an
   OpenAI-compatible local server, or your own function. Every answer is checked against the official
   list, so it only returns real, current SCED codes.

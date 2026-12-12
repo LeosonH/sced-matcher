@@ -3,6 +3,12 @@ All notable changes to sced-matcher will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [0.3.1] - 2026-12-11
+### Fixed
+- A `.env` file is now read from the working folder and the folders above it. In 0.3.0 it
+  was only found when it sat next to the installed package, so API keys in a project's
+  `.env` were missed.
+
 ## [0.3.0] - 2026-12-11
 ### Changed
 - Updated the bundled SCED data to **version 13.0**, as a CSV built from the official NCES

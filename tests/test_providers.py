@@ -1,4 +1,5 @@
 import json
+import os
 from types import SimpleNamespace
 
 import anthropic
@@ -194,3 +195,18 @@ def test_retry_on_status_code(fake_client):
 
     assert SCEDMatcher(llm=llm).match("Calculus").code == "02121"
     assert len(calls) == 2
+
+
+def test_dotenv_read_from_working_folder(tmp_path, monkeypatch):
+    from sced_matcher.providers import _load_dotenv
+
+    (tmp_path / ".env").write_text("SCED_MATCHER_TEST_KEY=from-dotenv\n", encoding="utf-8")
+    sub = tmp_path / "project"
+    sub.mkdir()
+    monkeypatch.chdir(sub)  # found in a parent folder too
+    monkeypatch.delenv("SCED_MATCHER_TEST_KEY", raising=False)
+    try:
+        _load_dotenv()
+        assert os.environ.get("SCED_MATCHER_TEST_KEY") == "from-dotenv"
+    finally:
+        os.environ.pop("SCED_MATCHER_TEST_KEY", None)

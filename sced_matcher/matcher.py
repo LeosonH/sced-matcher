@@ -11,8 +11,8 @@ from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass
 from typing import Any, Callable, Iterable, Sequence
 
-from .catalog import Catalog, Course, load_catalog
-from .providers import LLM, GeminiProvider, RefusalError, get_provider
+from .catalog import Catalog, Course, Ranked, load_catalog
+from .providers import LLM, KEYWORD, GeminiProvider, RefusalError, get_provider, resolve_provider_name
 
 logger = logging.getLogger(__name__)
 
@@ -57,13 +57,17 @@ class SCEDMatcher:
     descriptions of the closest candidates. The answer is checked against the
     catalog, so only real, current SCED codes are returned.
 
+    With ``provider="keyword"`` no language model is used: the top keyword match is
+    returned, offline and free, with a confidence based on how clearly it wins.
+
     Args:
         api_key: API key for the provider. Defaults to the provider's usual
             environment variable (``GEMINI_API_KEY``, ``ANTHROPIC_API_KEY`` or
             ``OPENAI_API_KEY``); a ``.env`` file in the working directory is read too.
         model: Model name. Defaults to ``SCED_MATCHER_MODEL`` or the provider's default.
-        provider: ``"gemini"`` (default), ``"anthropic"`` or ``"openai"``. Defaults to
-            ``SCED_MATCHER_PROVIDER``, then Gemini.
+        provider: ``"gemini"`` (default), ``"anthropic"``, ``"openai"``, or ``"keyword"``
+            for offline matching without a model. Defaults to ``SCED_MATCHER_PROVIDER``,
+            then Gemini.
         llm: Your own provider: a callable ``llm(system, prompt, schema) -> str``, or a
             provider object from :mod:`sced_matcher.providers` built with custom options.
             Replaces ``provider``, ``api_key``, ``model`` and ``client``.
@@ -92,15 +96,20 @@ class SCEDMatcher:
         self.catalog = catalog or load_catalog()
         self.candidates = candidates
         self.max_retries = max_retries
-        if llm is None:
+        settings = api_key or model or client or provider_options
+        if llm is not None:
+            if provider or settings:
+                raise ValueError("Pass either llm= or provider settings, not both.")
+        elif resolve_provider_name(provider) == KEYWORD:
+            if settings:
+                raise ValueError("The keyword provider takes no API key, model, client or options.")
+        else:
             llm = get_provider(provider, api_key=api_key, model=model, client=client, **provider_options)
-        elif provider or api_key or model or client or provider_options:
-            raise ValueError("Pass either llm= or provider settings, not both.")
         self.llm = llm
-        self.provider = getattr(llm, "name", "custom")
+        self.provider = KEYWORD if llm is None else getattr(llm, "name", "custom")
         self.model = getattr(llm, "model", None)
         self.client = getattr(llm, "client", None)
-        self._system_instruction = _system_instruction(self.catalog)
+        self._system_instruction = _system_instruction(self.catalog) if llm is not None else ""
 
     # ------------------------------------------------------------------ single
 
@@ -109,16 +118,20 @@ class SCEDMatcher:
 
         Raises:
             ValueError: if ``title`` is empty.
-            RuntimeError: if no valid code came back after the retries.
-            google.genai.errors.APIError: for API errors that are not retried.
+            RuntimeError: if no valid code came back after the retries, or (keyword
+                provider) no SCED title or description shares a word with the course.
+            RefusalError: if the model declined the request.
+            Exception: the provider SDK's own error, for API errors that are not retried.
         """
         title = _clean_text(title)
         description = _clean_text(description)
         if not title and not description:
             raise ValueError("A course title or description is required.")
 
-        shortlist = [c for c, _ in self.catalog.search(f"{title} {title} {description}", self.candidates)]
-        prompt = _user_prompt(title, description, shortlist)
+        ranked = self.catalog.rank(title, description, max(self.candidates, 2))
+        if self.llm is None:
+            return _keyword_match(title or description[:40], ranked)
+        prompt = _user_prompt(title, description, [r.course for r in ranked[: self.candidates]])
 
         last_problem = "no attempts made"
         rejected = ""
@@ -127,7 +140,7 @@ class SCEDMatcher:
                 text = self._generate(prompt + rejected)
             except Exception as exc:  # noqa: BLE001 - decide below whether to retry
                 if _is_retryable(exc) and attempt < self.max_retries:
-                    logger.warning("Gemini request failed (%s); retrying", exc)
+                    logger.warning("Request failed (%s); retrying", exc)
                     last_problem = str(exc)
                     _sleep_backoff(attempt + 1)
                     continue
@@ -139,6 +152,16 @@ class SCEDMatcher:
             rejected = f"\n\nA previous answer was rejected because {result}. Choose a code from the list."
             logger.warning("Invalid answer for %r: %s", title or description[:40], result)
         raise RuntimeError(f"No valid SCED code for {title or description[:40]!r}: {last_problem}")
+
+    def suggest(self, title: str, description: str | None = None, k: int = 5) -> list[tuple[Course, float]]:
+        """Return the ``k`` most likely SCED codes for a course by keyword, best first.
+
+        Needs no API key, whatever the provider. Returns ``(course, score)`` pairs; a
+        score is only meaningful compared with other scores for the same course.
+        """
+        title = _clean_text(title)
+        description = _clean_text(description)
+        return [(r.course, r.score) for r in self.catalog.rank(title, description, k)]
 
     def get_sced_match(self, course_input: str, return_details: bool = False):
         """Return the SCED code for a course, or ``None`` if matching fails.
@@ -205,6 +228,7 @@ class SCEDMatcher:
         course_name_col: str | None = None,
         course_desc_col: str | None = None,
         *,
+        suggestions: int = 0,
         max_workers: int = 4,
         on_progress: Callable[[int, int], None] | None = None,
     ):
@@ -218,6 +242,9 @@ class SCEDMatcher:
             course_name_col: Column with course names (default: the first column).
             course_desc_col: Column with descriptions (default: the second column, if
                 there is one). Pass ``False`` to match on names only.
+            suggestions: Also add this many ``SCED_Suggestion_<n>`` columns: the next
+                most likely codes by keyword (other than ``SCED_Code``), as
+                ``"code title"``, for a reviewer to choose from.
         """
         if df.shape[1] < 1:
             raise ValueError("DataFrame must have at least 1 column.")
@@ -231,14 +258,26 @@ class SCEDMatcher:
                 raise KeyError(f"Column {col!r} not in DataFrame")
 
         descriptions = df[desc_col] if desc_col is not None else [None] * len(df)
-        results = self.match_many(
-            list(zip(df[name_col], descriptions)), max_workers=max_workers, on_progress=on_progress
-        )
+        courses = list(zip(df[name_col], descriptions))
+        results = self.match_many(courses, max_workers=max_workers, on_progress=on_progress)
         out = df.copy()
         out["SCED_Code"] = [r.code if r else None for r in results]
         out["SCED_Course_Title"] = [r.title if r else None for r in results]
         out["SCED_Confidence"] = [r.confidence if r else None for r in results]
         out["SCED_Rationale"] = [r.rationale if r else None for r in results]
+        if suggestions > 0:
+            columns: list[list[str | None]] = [[] for _ in range(suggestions)]
+            cache: dict[tuple, list[str]] = {}
+            for (name, desc), result in zip(courses, results):
+                key = (_clean_text(name), _clean_text(desc), result.code if result else None)
+                if key not in cache:
+                    ranked = self.suggest(key[0], key[1], suggestions + 1)
+                    cache[key] = [f"{c.code} {c.title}" for c, _ in ranked if c.code != key[2]][:suggestions]
+                found = cache[key]
+                for n, column in enumerate(columns):
+                    column.append(found[n] if n < len(found) else None)
+            for n, column in enumerate(columns, start=1):
+                out[f"SCED_Suggestion_{n}"] = column
         return out
 
     def process_csv_file(self, input_file_path, output_file_path=None, **kwargs):
@@ -277,6 +316,24 @@ class SCEDMatcher:
         if confidence not in _CONFIDENCE:
             confidence = "low"
         return SCEDMatch.from_course(course, confidence, str(data.get("rationale", "")).strip())
+
+
+def _keyword_match(label: str, ranked: Sequence[Ranked]) -> SCEDMatch:
+    """Turn the keyword ranking into a match, with a confidence from how clearly it wins."""
+    if not ranked:
+        raise RuntimeError(f"No SCED course shares a keyword with {label!r}")
+    top = ranked[0]
+    second = ranked[1] if len(ranked) > 1 else None
+    margin = 1.0 if second is None else (top.score - second.score) / top.score
+    if top.exact_title and not (second and second.exact_title):
+        confidence, reason = "high", "Same title as the SCED course"
+    elif margin >= 0.3 or (top.title_similarity >= 0.6 and margin >= 0.15):
+        confidence, reason = "medium", "Clearly the closest keyword match"
+    else:
+        confidence, reason = "low", "Closest keyword match, but others are close"
+    if second is not None:
+        reason += f"; next was {second.course.code} {second.course.title}"
+    return SCEDMatch.from_course(top.course, confidence, reason + ".")
 
 
 def _clean_text(value: object) -> str:

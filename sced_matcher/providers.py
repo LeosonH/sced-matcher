@@ -212,18 +212,28 @@ PROVIDERS: dict[str, Callable[..., LLM]] = {
 }
 
 
+KEYWORD = "keyword"
+"""Provider name for offline keyword matching, handled by :class:`SCEDMatcher` itself."""
+
+
+def resolve_provider_name(name: str | None = None) -> str:
+    """The provider to use: ``name``, else ``SCED_MATCHER_PROVIDER``, else ``"gemini"``."""
+    _load_dotenv()
+    return (name or os.getenv("SCED_MATCHER_PROVIDER") or "gemini").strip().lower()
+
+
 def get_provider(name: str | None = None, **kwargs: Any) -> LLM:
     """Create a built-in provider by name: ``"gemini"`` (default), ``"anthropic"`` or ``"openai"``.
 
     With no name, ``SCED_MATCHER_PROVIDER`` is used, then Gemini. A ``.env`` file in
     the working directory is read first, if ``python-dotenv`` is installed.
     """
-    _load_dotenv()
-    name = (name or os.getenv("SCED_MATCHER_PROVIDER") or "gemini").strip().lower()
+    name = resolve_provider_name(name)
     try:
         cls = PROVIDERS[name]
     except KeyError:
-        raise ValueError(f"Unknown provider {name!r}; choose gemini, anthropic or openai") from None
+        hint = " (use SCEDMatcher(provider='keyword'))" if name == KEYWORD else ""
+        raise ValueError(f"Unknown provider {name!r}; choose gemini, anthropic or openai{hint}") from None
     return cls(**kwargs)
 
 

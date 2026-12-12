@@ -25,6 +25,15 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - `SCEDMatcher(llm=...)` for any other model: a function that takes the prompts and a JSON Schema
   and returns text.
 - `--provider` and `--base-url` options, and the `SCED_MATCHER_PROVIDER` variable.
+- Offline keyword matching with `provider="keyword"` (`-p keyword`): no API key or model, with a
+  confidence from how clearly the top code wins.
+- `suggest()` and `process_dataframe(suggestions=N)` (`--suggestions N`), listing the next most
+  likely codes for review.
+- Better keyword ranking:
+  - expands common abbreviations, numbering and grade levels
+  - ranks exact title matches first
+  - ranks catch-all codes and unrequested AP/IB/PLTW/CI codes lower
+- `Catalog.rank()`, which takes a title and description separately.
 - `SCEDMatcher.match()`, which returns a `SCEDMatch` with code, title, description,
   confidence and rationale.
 - `match_many()` and parallel batch processing (`max_workers`). Duplicate courses are

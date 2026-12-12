@@ -31,6 +31,7 @@ def _cmd_match(args: argparse.Namespace) -> int:
             out,
             course_name_col=args.name_col,
             course_desc_col=False if args.no_description else args.desc_col,
+            suggestions=args.suggestions,
             max_workers=args.workers,
             on_progress=None if args.quiet else _progress,
         )
@@ -40,6 +41,13 @@ def _cmd_match(args: argparse.Namespace) -> int:
     print(f"{result.code}\t{result.title}\t({result.confidence})")
     if not args.quiet and result.rationale:
         print(result.rationale)
+    if args.suggestions:
+        others = [c for c, _ in matcher.suggest(args.title, args.description, args.suggestions + 1)]
+        others = [c for c in others if c.code != result.code][: args.suggestions]
+        if others:
+            print("Other likely codes:")
+            for course in others:
+                print(f"  {course.code}\t{course.title}")
     return 0
 
 
@@ -70,7 +78,7 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--version", action="version", version=f"%(prog)s {__version__}")
     sub = parser.add_subparsers(dest="command", required=True)
 
-    m = sub.add_parser("match", help="match a course, or every row of a CSV file, with an LLM")
+    m = sub.add_parser("match", help="match a course, or every row of a CSV file")
     src = m.add_mutually_exclusive_group(required=True)
     src.add_argument("title", nargs="?", help="course title to match")
     src.add_argument("-i", "--input", help="CSV file to match (names in the first column)")
@@ -82,11 +90,20 @@ def build_parser() -> argparse.ArgumentParser:
     m.add_argument(
         "-p",
         "--provider",
-        choices=["gemini", "anthropic", "openai"],
-        help="model provider (default: $SCED_MATCHER_PROVIDER or gemini)",
+        choices=["gemini", "anthropic", "openai", "keyword"],
+        help="model provider, or 'keyword' to match offline without one "
+        "(default: $SCED_MATCHER_PROVIDER or gemini)",
     )
     m.add_argument("--model", help="model name (default: $SCED_MATCHER_MODEL or the provider's default)")
     m.add_argument("--base-url", help="OpenAI-compatible server URL, with --provider openai")
+    m.add_argument(
+        "-s",
+        "--suggestions",
+        type=int,
+        default=0,
+        metavar="N",
+        help="also list N other likely codes (CSV: SCED_Suggestion_1..N columns)",
+    )
     m.add_argument("-w", "--workers", type=int, default=4, help="parallel requests (default: 4)")
     m.add_argument("-q", "--quiet", action="store_true", help="no progress or rationale")
     m.set_defaults(func=_cmd_match)

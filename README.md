@@ -8,7 +8,8 @@ Match K-12 course names and descriptions to standardized NCES
   OpenAI-compatible local server, or your own function. Every answer is checked against the official
   list, so it only returns real, current SCED codes.
 - Works on single courses, pandas DataFrames, CSV files, or from the command line.
-- Looks up codes and searches by keyword offline, with no API key.
+- Also matches offline by keyword, with no API key, and can list the next most likely codes for a
+  person to review.
 
 Matching needs credentials for one provider, such as a Gemini API key from
 [Google AI Studio](https://aistudio.google.com/apikey).
@@ -94,6 +95,42 @@ Provider notes:
 
 A model that declines a request raises `RefusalError`. In batch processing, that row is left empty.
 
+## Matching without a language model
+
+```python
+matcher = SCEDMatcher(provider="keyword")   # no API key, no network, no cost
+matcher.match("Spanish 2")                  # 24053 Spanish II, confidence "high"
+```
+
+Keyword matching ranks every SCED code by the words it shares with the course name and description.
+It expands common abbreviations and numbering first: "Alg II", "Pre-Calc", "AP US Hist", "Phys Ed",
+"Spanish 2" (Spanish II) and "English 10" (10th grade). Catch-all codes ("—Other", "Particular
+Topics", "Independent Study") and AP, IB, PLTW or concurrent-enrollment codes rank lower unless the
+course name asks for them.
+
+Confidence says how clearly the top code wins:
+
+- **high:** the course name is the same as the SCED title.
+- **medium:** the top code is well ahead of the next one.
+- **low:** other codes score about as well. Check these, or send them to a language model.
+
+It is fast and repeatable, and works well on course names close to SCED's own titles. It can't
+judge content the way a language model can: "Advanced Algebra" could be Algebra II or something
+else, and keywords alone can't tell.
+
+## Suggestions for review
+
+For any provider, `suggestions=` adds the next most likely codes by keyword, so a reviewer can
+correct a match by picking from a short list:
+
+```python
+result_df = matcher.process_dataframe(df, suggestions=3)
+# adds SCED_Suggestion_1..3, e.g. "03064 Regional Biology", next to SCED_Code
+```
+
+The suggestions never repeat `SCED_Code`. For one course, `matcher.suggest("Biology I", k=5)` returns
+`(Course, score)` pairs, best first, without calling any API.
+
 ## DataFrames and CSV files
 
 ```python
@@ -126,11 +163,12 @@ sced-matcher match "AP Calculus BC"
 sced-matcher match -i courses.csv -o courses_sced.csv
 sced-matcher match -p anthropic "AP Calculus BC"
 sced-matcher match --base-url http://localhost:11434/v1 --model llama4 "AP Calculus BC"
+sced-matcher match -p keyword -s 3 -i courses.csv   # offline, with 3 suggestion columns
 sced-matcher search "weight training"       # keyword search, no API key needed
 sced-matcher lookup 02121 08009             # show code titles and descriptions
 ```
 
-Run `sced-matcher match --help` for provider, column, model and concurrency options.
+Run `sced-matcher match --help` for provider, suggestion, column, model and concurrency options.
 
 ## Code lookup and search without an API key
 
@@ -141,11 +179,13 @@ catalog = load_catalog()
 catalog.get("02121").title                    # "Calculus"
 catalog.get("02131", include_archived=True)   # archived code, with its replacement codes
 catalog.search("intro to python", k=5)        # [(Course, score), ...]
+catalog.rank("Biology I", "Cells, genetics and ecology", k=5)   # title and description separately
 ```
 
 ## How matching works
 
-1. The course is ranked against all SCED 13.0 codes by keyword (BM25) to pick 25 close candidates.
+1. The course is ranked against all SCED 13.0 codes by keyword to pick 25 close candidates (the same
+   ranking as keyword mode).
 2. The model sees the title of every SCED code plus the full official descriptions of those
    candidates, and answers in a fixed JSON format.
 3. The chosen code is checked against the catalog. An invalid answer is retried, and rate limits and
@@ -158,7 +198,8 @@ caching can reuse it across a batch.
 
 | Setting | How to set it | Default |
 | --- | --- | --- |
-| Provider | `provider=`, `--provider`, or `SCED_MATCHER_PROVIDER` | `gemini` |
+| Provider | `provider=`, `--provider`, or `SCED_MATCHER_PROVIDER` (`gemini`, `anthropic`, `openai`, `keyword`) | `gemini` |
+| Suggestion columns | `suggestions=`, `--suggestions` | 0 |
 | API key | `api_key=`, or the provider's environment variable | none |
 | Model | `model=`, `--model`, or `SCED_MATCHER_MODEL` | the provider's default |
 | Candidates sent with descriptions | `candidates=` | 25 |
